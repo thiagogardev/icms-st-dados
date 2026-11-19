@@ -1,0 +1,33 @@
+# Changelog
+
+Mudanças relevantes nos dados e no código. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/);
+versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-BR/). Mudança de coluna ou de arquivo
+publicado conta como mudança incompatível.
+
+## [Não publicado]
+
+### Adicionado
+- Testes automáticos no GitHub Actions (Python 3.11, 3.12 e 3.13) a cada push e pull request.
+- Diagrama do fluxo de dados no README, CHANGELOG e guia de contribuição.
+
+## [0.1.0] - 2026-11-14
+
+### Adicionado
+- Convênio ICMS 142/2018 em dados abertos, com a vigência de cada redação (08/11).
+- Matriz de protocolos entre estados: materiais de construção com SP, autopeças (Prot. ICMS 41/08), outros segmentos, todos os protocolos vigentes do Confaz, exclusões, denúncias, publicação no DOU e retificações (09 e 10/11).
+- Listas estaduais de ST e MVA: MG, PR (com vigência), RS, BA, MT, PE (37-A, 37-B, 37-C), AL (todos os anexos) (09 e 10/11).
+- Segmentos fora da ST em GO, seções vigentes em SC, ST interna de SP (Portaria CAT 68/2019) e PB (10/11).
+- Alíquotas internas e FCP das 27 UFs e situação das fontes estaduais (10/11).
+- TIPI em dados abertos (15.620 linhas, 582 Ex) (10/11).
+- TEC: alíquota do Imposto de Importação por NCM, com vigência por data desde 01/09/2022 (12/11).
+
+### Corrigido
+- SC: título de veículos sem o trecho solto da remissão (10/11).
+- RS: certificado intermediário TLS como âncora, porque a raiz GoDaddy R1 ainda não está no certifi (09/11).
+- PB: a página da lista de PDFs saiu do ar; passa a usar o último PDF consolidado conhecido (13/11).
+
+### Removido
+- `catalogo.csv` dos protocolos, até a situação vigente/revogado ser conferida (10/11).
+
+[Não publicado]: https://github.com/thiagogardev/icms-st-dados/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/thiagogardev/icms-st-dados/releases/tag/v0.1.0

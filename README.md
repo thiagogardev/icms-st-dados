@@ -1,5 +1,7 @@
 # ICMS ST: dados abertos do Convênio ICMS 142/2018
 
+[![testes](https://github.com/thiagogardev/icms-st-dados/actions/workflows/testes.yml/badge.svg)](https://github.com/thiagogardev/icms-st-dados/actions/workflows/testes.yml)
+
 A lista nacional de bens sujeitos à substituição tributária do ICMS (CEST,
 NCM/SH, descrição e segmento), extraída do texto consolidado do Confaz e
 organizada **com a vigência de cada redação**: o que vale hoje, o que valia
@@ -14,6 +16,23 @@ qualquer pessoa possa refazer e conferir.
 > Situação em 08/11/2026: **1.043 CESTs vigentes** em 25 segmentos, 1.220
 > redações no histórico (136 anteriores, 12 revogadas, 29 que nunca tiveram
 > efeito) e 222 itens do Anexo XXVII.
+
+## Como os dados são feitos
+
+```mermaid
+flowchart LR
+    subgraph Fontes oficiais
+        A[Confaz<br/>Convênio 142 e protocolos]
+        B[Sefaz estaduais<br/>RICMS, decretos, portarias]
+        C[Receita e Camex<br/>TIPI e TEC]
+    end
+    A & B & C -->|httpx, lxml, pdfplumber| S[scripts/*.py<br/>um leitor por fonte]
+    S --> D[(dados/<br/>CSV e JSON com vigência<br/>e metadados com hash da fonte)]
+    D --> T[tests/<br/>gabaritos e casos da fonte]
+    T -->|GitHub Actions| OK{{dados conferidos}}
+```
+
+Cada leitor guarda o hash SHA-256 do que leu, então dá para provar de qual versão da norma veio cada linha.
 
 ## Arquivos
 
