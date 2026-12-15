@@ -1,0 +1,56 @@
+{
+  "gerado_em": "2026-12-15T12:23:34+00:00",
+  "resultado": "ok",
+  "onde": "servidor no Brasil (cron diário)",
+  "conv142": {
+    "atos_nao_consolidados": [
+      {
+        "ato": "Conv. ICMS 166/26",
+        "alvo": "Conv. ICMS 142/18 Anexo XIV",
+        "operacao": "nova_redacao_anexo",
+        "efeitos_desde": "2027-01-01",
+        "itens_novos": 18,
+        "situacao": "aplicado"
+      }
+    ]
+  },
+  "protocolos": {
+    "atos_nao_consolidados": [
+      {
+        "ato": "Prot. ICMS 135/26",
+        "alvo": "Prot. ICMS 60/11",
+        "operacao": "excluir_signatario",
+        "efeitos_desde": "2027-02-01",
+        "situacao": "aguardando_efeito"
+      },
+      {
+        "ato": "Prot. ICMS 145/26",
+        "alvo": "Prot. ICMS 128/10",
+        "operacao": "revogar_protocolo",
+        "efeitos_desde": "2027-02-01",
+        "situacao": "aplicado"
+      },
+      {
+        "ato": "Prot. ICMS 153/26",
+        "alvo": "Prot. ICMS 45/13",
+        "operacao": "revogar_itens",
+        "efeitos_desde": "2027-02-01",
+        "situacao": "aplicado"
+      },
+      {
+        "ato": "Prot. ICMS 156/26",
+        "alvo": "Prot. ICMS 15/07",
+        "operacao": "excluir_cests",
+        "efeitos_desde": "2027-01-01",
+        "situacao": "aguardando_efeito"
+      },
+      {
+        "ato": "Prot. ICMS 156/26",
+        "alvo": "Prot. ICMS 15/07",
+        "operacao": "excluir_cests",
+        "efeitos_desde": "2027-02-01",
+        "situacao": "aguardando_efeito"
+      }
+    ]
+  }
+}
