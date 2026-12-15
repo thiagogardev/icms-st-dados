@@ -32,6 +32,21 @@ from conv142 import USER_AGENT  # noqa: E402
 RAIZ = Path(__file__).resolve().parent.parent
 INDICE = "https://www.confaz.fazenda.gov.br/legislacao/protocolos/{ano}"
 _LINK = re.compile(r'<a[^>]*href="[^"]*/protocolos/(\d{4})/(pt\d+_\d+)"[^>]*title="([^"]*)"', re.I)
+# Linha da tabela do índice: número com link e, na célula seguinte, a ementa. Vários protocolos (o 15/07,
+# por exemplo) vêm com title="" no link; a ementa então sai daqui (15/12/2026).
+_LINHA = re.compile(r'<a[^>]*href="[^"]*/protocolos/(\d{4})/(pt\d+_\d+)"[^>]*>\s*\d+\s*</a>.*?</td>\s*<td[^>]*>(.*?)</td>',
+                    re.I | re.S)
+
+
+def ementas_da_tabela(pagina_html: str) -> dict[str, str]:
+    """{pagina: ementa} da tabela do índice anual, para quando o link não traz o título."""
+    saida = {}
+    for _a, pagina, celula in _LINHA.findall(pagina_html):
+        t = html_mod.unescape(re.sub(r"<[^>]+>", " ", celula))
+        t = re.sub(r"\s+", " ", t).strip()
+        if t and pagina not in saida:
+            saida[pagina] = t
+    return saida
 # Protocolo-base: o título COMEÇA com "Dispõe sobre a substituição tributária nas operações". "Revoga o Protocolo
 # ICMS nº X, que dispõe sobre a substituição tributária" é um revogador, lido à parte.
 _BASE = re.compile(r"^\s*Disp[õo]e sobre a (?:sobre a )?substitui[çc][ãa]o tribut[áa]ria nas opera[çc][õo]es", re.I)
@@ -130,22 +145,28 @@ def mudancas_de_signatarios(cabecalho: str, ref: date) -> list[dict]:
 def indice(ano: int, cliente) -> list[tuple[str, str, str, str]]:
     import httpx
 
-    for tentativa in range(3):
+    for tentativa in range(5):
         try:
             r = cliente.get(INDICE.format(ano=ano))
             break
         except httpx.TimeoutException:
-            if tentativa == 2:
+            if tentativa == 4:
                 raise
-            time.sleep(5)
+            time.sleep(15 * (tentativa + 1))
     if r.status_code != 200:
         return []
     vistos, saida = set(), []
-    for a, pagina, titulo in _LINK.findall(r.text):
+    ementas = ementas_da_tabela(r.text)
+    links = [(a, pg, t) for a, pg, t in _LINK.findall(r.text) if t.strip()]
+    com_titulo = {pg for _a, pg, _t in links}
+    # Links sem title: entram com a ementa da tabela.
+    links += [(ano_s, pg, ementa) for pg, ementa in ementas.items() if pg not in com_titulo
+              for ano_s in [str(ano)]]
+    for a, pagina, titulo in links:
         if pagina in vistos:
             continue
         vistos.add(pagina)
-        titulo = html_mod.unescape(titulo)
+        titulo = re.sub(r"\s+", " ", html_mod.unescape(titulo)).strip()
         if _BASE.search(titulo):
             saida.append((f"{a}/{pagina}", pagina, titulo, "base"))
         elif _REVOGADOR.search(titulo):
@@ -197,7 +218,10 @@ def ler(pagina_html: str, ref: date) -> dict:
     # Sem nenhuma menção ao destino, o protocolo só obriga quem assina: destino implícito = signatários.
     implicito = not entre and not destinos and not re.search(r"destinad", cl["texto"], re.I)
     # Retenção só pelo industrial ou importador (atacadista que revende não retém por este protocolo).
-    restrito = bool(re.search(r"fica atribu[íi]da ao (?:estabelecimento |contribuinte )?(?:industrial|importador)", cl["texto"], re.I))
+    # Duas redações: "fica atribuída ao industrial..." e "destinadas ao Estado X, por importador ou industrial
+    # fabricante" (Prot. 68/07, 99/07, 91/07 e outros).
+    restrito = bool(re.search(r"fica atribu[íi]da ao (?:estabelecimento |contribuinte )?(?:industrial|importador)"
+                              r"|,\s*por (?:estabelecimento )?(?:importador|industrial)", cl["texto"], re.I))
     # Quem aderiu depois aparece na lista de destinos da cláusula sem estar no preâmbulo.
     # O preâmbulo vigente pode ainda listar quem saiu depois (exclusão ou denúncia nas notas): aplica as notas
     # na ordem; a lista de destinos da cláusula vigente vale por último.
@@ -246,14 +270,14 @@ def main(argv: list[str] | None = None) -> int:
                 if cache and cache.exists():
                     texto, status = cache.read_text(encoding="utf-8"), 200
                 else:
-                    for tentativa in range(3):  # o Confaz às vezes demora a responder
+                    for tentativa in range(5):  # o Confaz às vezes demora a responder
                         try:
                             r = cli.get(p.BASE_URL + caminho)
                             break
                         except httpx.TimeoutException:
-                            if tentativa == 2:
+                            if tentativa == 4:
                                 raise
-                            time.sleep(5)
+                            time.sleep(15 * (tentativa + 1))
                     texto, status = r.text, r.status_code
                     if cache and status == 200:
                         cache.parent.mkdir(parents=True, exist_ok=True)

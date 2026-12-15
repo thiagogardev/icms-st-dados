@@ -1,0 +1,66 @@
+name: atualizar
+
+# Gera de novo, todo dia, os dados do Convênio 142 e dos protocolos a partir do Confaz.
+# Precisa ser diário: a situação de cada item (vigente, futura, revogada), a saída de UF de um protocolo
+# e os atos ainda não consolidados (dados/atos_nao_consolidados.csv) mudam sozinhos na data de efeito.
+# O catálogo dos protocolos (índices anuais do Confaz, ~1.500 páginas) roda só às segundas.
+# dados/geracao.json registra a última geração completa; o vigia de rotinas confere que ele tem menos de 30 h.
+
+on:
+  schedule:
+    - cron: "15 6 * * *"   # 03:15 em Brasília: a data do runner (UTC) já é o dia certo
+  workflow_dispatch:
+    inputs:
+      catalogo:
+        description: "Gerar também o catálogo dos protocolos"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Convênio 142
+        run: python scripts/conv142.py
+      - name: Catálogo dos protocolos (segundas ou a pedido)
+        env:
+          PEDIDO: ${{ github.event.inputs.catalogo }}
+        run: |
+          if [ "$PEDIDO" = "true" ] || [ "$(date -u +%u)" = "1" ]; then python scripts/catalogo_protocolos.py; else echo "catálogo só às segundas"; fi
+      - name: Protocolos
+        run: python scripts/protocolos.py
+      - name: Testes
+        run: pytest -q
+      - name: Registro da geração
+        run: |
+          python - <<'EOF'
+          import json, datetime, pathlib
+          d = {"gerado_em": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+               "resultado": "ok", "execucao": "${{ github.run_id }}"}
+          for nome in ("conv142", "protocolos"):
+              m = json.loads(pathlib.Path(f"dados/{nome}/metadados.json").read_text(encoding="utf-8"))
+              d[nome] = {"atos_nao_consolidados": m.get("atos_nao_consolidados", [])}
+          pathlib.Path("dados/geracao.json").write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          EOF
+      - name: Commit
+        run: |
+          git config user.name "icms-st-dados (automático)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          git commit -q -m "Dados gerados de novo em $(date -u +%Y-%m-%d) (Confaz)"
+          git pull -q --rebase && git push

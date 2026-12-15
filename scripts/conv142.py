@@ -501,11 +501,16 @@ def main(argv: list[str] | None = None) -> int:
     bruto = a.html.read_bytes() if a.html else baixar()
     ref = date.fromisoformat(a.ref) if a.ref else date.today()
     dados = ler_html(bruto.decode("utf-8", errors="replace"), ref)
+    # Atos publicados que o Confaz ainda não levou à página consolidada (dados/atos_nao_consolidados.csv).
+    import atos_nao_consolidados
+    from protocolos import texto_do_conteudo
+    aplicados = atos_nao_consolidados.aplicar_conv142(dados, texto_do_conteudo(bruto.decode("utf-8", errors="replace")), ref)
     meta = {
         "fonte": URL,
         "obtido_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "sha256_pagina": hashlib.sha256(bruto).hexdigest(),
         "data_referencia_situacao": ref.isoformat(),
+        "atos_nao_consolidados": aplicados,
     }
     resumo = gravar(dados, a.saida, meta)
     print(json.dumps({k: v for k, v in resumo.items() if k != "avisos_validacao"}, ensure_ascii=False, indent=2))

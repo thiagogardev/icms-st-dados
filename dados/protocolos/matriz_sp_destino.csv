@@ -185,6 +185,313 @@ SP,RS,Prot. ICMS 92/09,CEST 10.076.00,8302.10.00,83021000,"Dobradiças de metais
 SP,RS,Prot. ICMS 92/09,CEST 10.077.00,8307,8307,"Tubos flexíveis de metais comuns, mesmo com acessórios, para uso na construção",,10.077.00,2026-08-01,,
 SP,RS,Prot. ICMS 92/09,CEST 10.078.00,8311,8311,"Fios, varetas, tubos, chapas, eletrodos e artefatos semelhantes, de metais comuns ou de carbonetos metálicos, revestidos exterior ou interiormente de decapantes ou de fundentes, para soldagem (soldadura) ou depósito de metal ou de carbonetos metálicos fios e varetas de pós de metais comuns aglomerados, para metalização por projeção",,10.078.00,2026-08-01,,
 SP,RS,Prot. ICMS 92/09,CEST 10.079.00,8481,8481,"Torneiras, válvulas (incluídas as redutoras de pressão e as termostáticas) e dispositivos semelhantes, para canalizações, caldeiras, reservatórios, cubas e outros recipientes",,10.079.00,2026-08-01,,
+SP,RJ,Prot. ICMS 68/07,CEST 13.001.00,3003 3004,3003;3004,"Medicamentos de referência - positiva, exceto para uso veterinário",,13.001.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.001.01,3003 3004,3003;3004,"Medicamentos de referência - negativa, exceto para uso veterinário",,13.001.01,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.001.02,3003 3004,3003;3004,"Medicamentos de referência - neutra, exceto para uso veterinário",,13.001.02,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.002.00,3003 3004,3003;3004,"Medicamentos genérico - positiva, exceto para uso veterinário",,13.002.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.002.01,3003 3004,3003;3004,"Medicamentos genérico - negativa, exceto para uso veterinário",,13.002.01,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.002.02,3003 3004,3003;3004,"Medicamentos genérico - neutra, exceto para uso veterinário",,13.002.02,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.003.00,3003 3004,3003;3004,"Medicamentos similar - positiva, exceto para uso veterinário",,13.003.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.003.01,3003 3004,3003;3004,"Medicamentos similar - negativa, exceto para uso veterinário",,13.003.01,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.003.02,3003 3004,3003;3004,"Medicamentos similar - neutra, exceto para uso veterinário",,13.003.02,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.004.00,3003 3004,3003;3004,"Outros tipos de medicamentos - positiva, exceto para uso veterinário",,13.004.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.004.01,3003 3004,3003;3004,"Outros tipos de medicamentos - negativa, exceto para uso veterinário",,13.004.01,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.004.02,3003 3004,3003;3004,"Outros tipos de medicamentos - neutra, exceto para uso veterinário",,13.004.02,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.005.00,3006.60.00,30066000,"Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - positiva.",,13.005.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.005.01,3006.60.00,30066000,"Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - negativa.",,13.005.01,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.005.02,3006.60.00,30066000,"Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – positiva.",,13.005.02,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.005.03,3006.60.00,30066000,"Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – negativa.",,13.005.03,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.005.04,3006.60.00,30066000,"Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – positiva.",,13.005.04,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.005.05,3006.60.00,30066000,"Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – negativa.",,13.005.05,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.006.00,2936,2936,"Provitaminas e vitaminas, naturais ou reproduzidas por síntese (incluídos os concentrados naturais), bem como os seus derivados utilizados principalmente como vitaminas, misturados ou não entre si, mesmo em quaisquer soluções - neutra",,13.006.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.007.00,3006.30,300630,Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - positiva,,13.007.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.007.01,3006.30,300630,Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - negativa,,13.007.01,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.008.00,3002,3002,"Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário - positiva",,13.008.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.008.01,3002,3002,"Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário - negativa",,13.008.01,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.009.00,3002,3002,"Vacinas e produtos semelhantes, exceto para uso veterinário - positiva;",,13.009.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.009.01,3002,3002,"Vacinas e produtos semelhantes, exceto para uso veterinário - negativa;",,13.009.01,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.010.00,3005.10.10,30051010,"Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Positiva",,13.010.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.010.01,3005.10.10,30051010,"Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Negativa",,13.010.01,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.011.00,3005,3005,"Algodão, atadura, esparadrapo, gazes, pensos, sinapismos, e outros, acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, não impregnados ou recobertos de substâncias farmacêuticas - Lista Neutra",,13.011.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.012.00,4015.12.00 4015.19.00,40151200;40151900,Luvas cirúrgicas e luvas de procedimento - neutra,,13.012.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.013.00,4014.10.00,40141000,Preservativo – neutra,,13.013.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.014.00,9018.31,901831,"Seringas, mesmo com agulhas - neutra",,13.014.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.015.00,9018.32.1,9018321,Agulhas para seringas - neutra,,13.015.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.016.00,3926.90.90 9018.90.99,39269090;90189099,Contraceptivos (dispositivos intrauterinos - DIU) - neutra,,13.016.00,,,industrial_ou_importador
+SP,AL,Prot. ICMS 15/07,CEST 21.001.00,7321.11.00 7321.81.00 7321.90.00,73211100;73218100;73219000,Fogões de cozinha de uso doméstico e suas partes,,21.001.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.001.00,7321.11.00 7321.81.00 7321.90.00,73211100;73218100;73219000,Fogões de cozinha de uso doméstico e suas partes,,21.001.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.002.00,8418.10.00,84181000,"Combinações de refrigeradores e congeladores (“freezers”), munidos de portas exteriores separadas",,21.002.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.002.00,8418.10.00,84181000,"Combinações de refrigeradores e congeladores (“freezers”), munidos de portas exteriores separadas",,21.002.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.003.00,8418.21.00,84182100,"Refrigeradores do tipo doméstico, de compressão",,21.003.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.003.00,8418.21.00,84182100,"Refrigeradores do tipo doméstico, de compressão",,21.003.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.004.00,8418.29.00,84182900,Outros refrigeradores do tipo doméstico,,21.004.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.004.00,8418.29.00,84182900,Outros refrigeradores do tipo doméstico,,21.004.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.005.00,8418.30.00,84183000,"Congeladores (“freezers”) horizontais tipo arca, de capacidade não superior a 800 litros",,21.005.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.005.00,8418.30.00,84183000,"Congeladores (“freezers”) horizontais tipo arca, de capacidade não superior a 800 litros",,21.005.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.006.00,8418.40.00,84184000,"Congeladores (“freezers”) verticais tipo armário, de capacidade não superior a 900 litros",,21.006.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.006.00,8418.40.00,84184000,"Congeladores (“freezers”) verticais tipo armário, de capacidade não superior a 900 litros",,21.006.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.007.00,8418.50,841850,"Outros móveis (arcas, armários, vitrines, balcões e móveis semelhantes) para a conservação e exposição de produtos, que incorporem um equipamento para a produção de frio",,21.007.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.007.00,8418.50,841850,"Outros móveis (arcas, armários, vitrines, balcões e móveis semelhantes) para a conservação e exposição de produtos, que incorporem um equipamento para a produção de frio",,21.007.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.008.00,8418.69.9,8418699,Mini adega e similares,,21.008.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.008.00,8418.69.9,8418699,Mini adega e similares,,21.008.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.009.00,8418.69.99,84186999,Máquinas para produção de gelo,,21.009.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.009.00,8418.69.99,84186999,Máquinas para produção de gelo,,21.009.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.010.00,8418.99.00,84189900,"Partes dos refrigeradores, congeladores, mini adegas e similares, máquinas para produção de gelo e bebedouros descritos nos CEST 21.002.00, 21.003.00, 21.004.00, 21.005.00, 21.006.00, 21.007.00, 21.008.00, 21.009.00 e 21.013.00",,21.010.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.010.00,8418.99.00,84189900,"Partes dos refrigeradores, congeladores, mini adegas e similares, máquinas para produção de gelo e bebedouros descritos nos CEST 21.002.00, 21.003.00, 21.004.00, 21.005.00, 21.006.00, 21.007.00, 21.008.00, 21.009.00 e 21.013.00",,21.010.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.011.00,8421.12,842112,Secadoras de roupa de uso doméstico,,21.011.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.011.00,8421.12,842112,Secadoras de roupa de uso doméstico,,21.011.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.012.00,8421.19.90,84211990,Outras secadoras de roupas e centrífugas de uso doméstico,,21.012.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.012.00,8421.19.90,84211990,Outras secadoras de roupas e centrífugas de uso doméstico,,21.012.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.013.00,8418.69.31,84186931,Bebedouros refrigerados para água,,21.013.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.013.00,8418.69.31,84186931,Bebedouros refrigerados para água,,21.013.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.014.00,8421.9,84219,"Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nos CEST 21.011.00 e 21.012.00 e 21.098.00",,21.014.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.014.00,8421.9,84219,"Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nos CEST 21.011.00 e 21.012.00 e 21.098.00",,21.014.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.015.00,8422.11.00 8422.90.10,84221100;84229010,Máquinas de lavar louça do tipo doméstico e suas partes,,21.015.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.015.00,8422.11.00 8422.90.10,84221100;84229010,Máquinas de lavar louça do tipo doméstico e suas partes,,21.015.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.016.00,8443.31,844331,"Máquinas que executem pelo menos duas das seguintes funções: impressão, cópia ou transmissão de telecópia (fax), capazes de ser conectadas a uma máquina automática para processamento de dados ou a uma rede",,21.016.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.016.00,8443.31,844331,"Máquinas que executem pelo menos duas das seguintes funções: impressão, cópia ou transmissão de telecópia (fax), capazes de ser conectadas a uma máquina automática para processamento de dados ou a uma rede",,21.016.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.017.00,8443.32,844332,"Outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si, capazes de ser conectados a uma máquina automática para processamento de dados ou a uma rede",,21.017.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.017.00,8443.32,844332,"Outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si, capazes de ser conectados a uma máquina automática para processamento de dados ou a uma rede",,21.017.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.018.00,8443.9,84439,"Partes e acessórios de máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 8442; e de outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si",,21.018.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.018.00,8443.9,84439,"Partes e acessórios de máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 8442; e de outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si",,21.018.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.019.00,8450.11.00,84501100,"Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade não superior a 10 kg, em peso de roupa seca, inteiramente automáticas",,21.019.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.019.00,8450.11.00,84501100,"Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade não superior a 10 kg, em peso de roupa seca, inteiramente automáticas",,21.019.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.020.00,8450.12.00,84501200,"Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, com secador centrífugo incorporado",,21.020.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.020.00,8450.12.00,84501200,"Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, com secador centrífugo incorporado",,21.020.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.021.00,8450.19.00,84501900,"Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico",,21.021.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.021.00,8450.19.00,84501900,"Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico",,21.021.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.022.00,8450.20,845020,"Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade superior a 10 kg, em peso de roupa seca",,21.022.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.022.00,8450.20,845020,"Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade superior a 10 kg, em peso de roupa seca",,21.022.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.023.00,8450.90,845090,"Partes de máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico",,21.023.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.023.00,8450.90,845090,"Partes de máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico",,21.023.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.024.00,8451.21.00,84512100,"Máquinas de secar de uso doméstico de capacidade não superior a 10 kg, em peso de roupa seca",,21.024.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.024.00,8451.21.00,84512100,"Máquinas de secar de uso doméstico de capacidade não superior a 10 kg, em peso de roupa seca",,21.024.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.025.00,8451.29.90,84512990,Outras máquinas de secar de uso doméstico,,21.025.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.025.00,8451.29.90,84512990,Outras máquinas de secar de uso doméstico,,21.025.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.026.00,8451.90,845190,Partes de máquinas de secar de uso doméstico,,21.026.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.026.00,8451.90,845190,Partes de máquinas de secar de uso doméstico,,21.026.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.027.00,8452.10.00,84521000,Máquinas de costura de uso doméstico,,21.027.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.027.00,8452.10.00,84521000,Máquinas de costura de uso doméstico,,21.027.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.028.00,8471.30,847130,"Máquinas automáticas para processamento de dados, portáteis, de peso não superior a 10 kg, contendo pelo menos uma unidade central de processamento, um teclado e uma tela",,21.028.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.028.00,8471.30,847130,"Máquinas automáticas para processamento de dados, portáteis, de peso não superior a 10 kg, contendo pelo menos uma unidade central de processamento, um teclado e uma tela",,21.028.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.029.00,8471.4,84714,Outras máquinas automáticas para processamento de dados,,21.029.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.029.00,8471.4,84714,Outras máquinas automáticas para processamento de dados,,21.029.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.030.00,8471.50.10,84715010,"Unidades de processamento, de pequena capacidade, exceto as das subposições 8471.41 ou 8471.49, podendo conter, no mesmo corpo, um ou dois dos seguintes tipos de unidades: unidade de memória, unidade de entrada e unidade de saída; baseadas em microprocessadores, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.70, podendo conter múltiplos conectores de expansão (“slots”), e valor FOB inferior ou igual a US$ 12.500,00, por unidade",,21.030.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.030.00,8471.50.10,84715010,"Unidades de processamento, de pequena capacidade, exceto as das subposições 8471.41 ou 8471.49, podendo conter, no mesmo corpo, um ou dois dos seguintes tipos de unidades: unidade de memória, unidade de entrada e unidade de saída; baseadas em microprocessadores, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.70, podendo conter múltiplos conectores de expansão (“slots”), e valor FOB inferior ou igual a US$ 12.500,00, por unidade",,21.030.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.031.00,8471.60.5,8471605,"Unidades de entrada, exceto as classificadas no código 8471.60.54",,21.031.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.031.00,8471.60.5,8471605,"Unidades de entrada, exceto as classificadas no código 8471.60.54",,21.031.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.032.00,8471.60.90,84716090,"Outras unidades de entrada ou de saída, podendo conter, no mesmo corpo, unidades de memória",,21.032.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.032.00,8471.60.90,84716090,"Outras unidades de entrada ou de saída, podendo conter, no mesmo corpo, unidades de memória",,21.032.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.033.00,8471.70,847170,Unidades de memória,,21.033.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.033.00,8471.70,847170,Unidades de memória,,21.033.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.034.00,8471.90,847190,"Outras máquinas automáticas para processamento de dados e suas unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em suporte sob forma codificada, e máquinas para processamento desses dados, não especificadas nem compreendidas em outras posições",,21.034.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.034.00,8471.90,847190,"Outras máquinas automáticas para processamento de dados e suas unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em suporte sob forma codificada, e máquinas para processamento desses dados, não especificadas nem compreendidas em outras posições",,21.034.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.035.00,8473.30,847330,Partes e acessórios das máquinas da posição 84.71,,21.035.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.035.00,8473.30,847330,Partes e acessórios das máquinas da posição 84.71,,21.035.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.036.00,8504.3,85043,"Outros transformadores, exceto os classificados nos códigos 8504.33.00 e 8504.34.00",,21.036.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.036.00,8504.3,85043,"Outros transformadores, exceto os classificados nos códigos 8504.33.00 e 8504.34.00",,21.036.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.037.00,8504.40.10,85044010,Carregadores de acumuladores,,21.037.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.037.00,8504.40.10,85044010,Carregadores de acumuladores,,21.037.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.038.00,8504.40.40,85044040,Equipamentos de alimentação ininterrupta de energia (UPS ou “no break”),,21.038.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.038.00,8504.40.40,85044040,Equipamentos de alimentação ininterrupta de energia (UPS ou “no break”),,21.038.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.039.00,8507.80.00,85078000,Outros acumuladores,,21.039.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.039.00,8507.80.00,85078000,Outros acumuladores,,21.039.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.040.00,8508,8508,Aspiradores,,21.040.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.040.00,8508,8508,Aspiradores,,21.040.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.041.00,8509,8509,"Aparelhos eletromecânicos de motor elétrico incorporado, de uso doméstico e suas partes",,21.041.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.041.00,8509,8509,"Aparelhos eletromecânicos de motor elétrico incorporado, de uso doméstico e suas partes",,21.041.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.042.00,8509.80.10,85098010,Enceradeiras,,21.042.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.042.00,8509.80.10,85098010,Enceradeiras,,21.042.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.043.00,8516.10.00,85161000,Chaleiras elétricas,,21.043.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.043.00,8516.10.00,85161000,Chaleiras elétricas,,21.043.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.044.00,8516.40.00,85164000,Ferros elétricos de passar,,21.044.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.044.00,8516.40.00,85164000,Ferros elétricos de passar,,21.044.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.045.00,8516.50.00,85165000,Fornos de micro-ondas,,21.045.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.045.00,8516.50.00,85165000,Fornos de micro-ondas,,21.045.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.046.00,8516.60.00,85166000,"Outros fornos; fogareiros (incluindo as chapas de cocção), grelhas e assadeiras, exceto os portáteis e os classificados no CEST 21.046.01",,21.046.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.046.00,8516.60.00,85166000,"Outros fornos; fogareiros (incluindo as chapas de cocção), grelhas e assadeiras, exceto os portáteis e os classificados no CEST 21.046.01",,21.046.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.046.01,8516.60.00,85166000,"Fogões de cozinha, exceto os portáteis",,21.046.01,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.046.01,8516.60.00,85166000,"Fogões de cozinha, exceto os portáteis",,21.046.01,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.047.00,8516.60.00,85166000,"Outros fornos; fogareiros (incluindo as chapas de cocção), grelhas e assadeiras, portáteis, exceto os classificados no CEST 21.047.01",,21.047.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.047.00,8516.60.00,85166000,"Outros fornos; fogareiros (incluindo as chapas de cocção), grelhas e assadeiras, portáteis, exceto os classificados no CEST 21.047.01",,21.047.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.047.01,8516.60.00,85166000,Fogões portáteis de cozinha,,21.047.01,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.047.01,8516.60.00,85166000,Fogões portáteis de cozinha,,21.047.01,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.048.00,8516.71.00,85167100,Outros aparelhos eletrotérmicos de uso doméstico - Cafeteiras,,21.048.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.048.00,8516.71.00,85167100,Outros aparelhos eletrotérmicos de uso doméstico - Cafeteiras,,21.048.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.049.00,8516.72.00,85167200,Outros aparelhos eletrotérmicos de uso doméstico - Torradeiras,,21.049.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.049.00,8516.72.00,85167200,Outros aparelhos eletrotérmicos de uso doméstico - Torradeiras,,21.049.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.050.00,8516.79,851679,Outros aparelhos eletrotérmicos de uso doméstico,,21.050.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.050.00,8516.79,851679,Outros aparelhos eletrotérmicos de uso doméstico,,21.050.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.051.00,8516.90.00,85169000,"Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos CEST 21.043.00, 21.044.00, 21.045.00, 21.046.00, 21.047.00, 21.048.00, 21.049.00 e 21.050.00",,21.051.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.051.00,8516.90.00,85169000,"Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos CEST 21.043.00, 21.044.00, 21.045.00, 21.046.00, 21.047.00, 21.048.00, 21.049.00 e 21.050.00",,21.051.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.051.01,8516.90.00,85169000,"Partes dos fogões de cozinha da posição 85.16, descritos nos CEST 21.046.01 e 21.047.01",,21.051.01,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.051.01,8516.90.00,85169000,"Partes dos fogões de cozinha da posição 85.16, descritos nos CEST 21.046.01 e 21.047.01",,21.051.01,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.052.00,8517.11.00,85171100,Aparelhos telefônicos por fio com unidade auscultador - microfone sem fio,,21.052.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.052.00,8517.11.00,85171100,Aparelhos telefônicos por fio com unidade auscultador - microfone sem fio,,21.052.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.053.00,8517.13.00 8517.14.3,85171300;8517143,"Telefones inteligentes (“smartphones”) e para redes celulares, excetos por satélite, os de uso automotivo e os classificados nos CEST 21.053.01",,21.053.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.053.00,8517.13.00 8517.14.3,85171300;8517143,"Telefones inteligentes (“smartphones”) e para redes celulares, excetos por satélite, os de uso automotivo e os classificados nos CEST 21.053.01",,21.053.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.053.01,8517.13.00 8517.14.31,85171300;85171431,"Telefones inteligentes (“smartphones”) e para redes celulares portáteis, excetos por satélite",,21.053.01,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.053.01,8517.13.00 8517.14.31,85171300;85171431,"Telefones inteligentes (“smartphones”) e para redes celulares portáteis, excetos por satélite",,21.053.01,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.054.00,8517.14,851714,"Outros telefones para outras redes sem fio, excetos os de uso automotivo e os classificados nos CEST 21.053.00 e 21.053.01",,21.054.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.054.00,8517.14,851714,"Outros telefones para outras redes sem fio, excetos os de uso automotivo e os classificados nos CEST 21.053.00 e 21.053.01",,21.054.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.055.00,8517.18.30,85171830,Outros aparelhos telefônicos não combinados com outros aparelhos,,21.055.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.055.00,8517.18.30,85171830,Outros aparelhos telefônicos não combinados com outros aparelhos,,21.055.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.055.01,8517.18.90,85171890,Outros aparelhos telefônicos,,21.055.01,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.055.01,8517.18.90,85171890,Outros aparelhos telefônicos,,21.055.01,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.056.00,8517.62.59,85176259,"Outros aparelhos para transmissão ou recepção de voz, imagem ou outros dados em rede com fio.",,21.056.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.056.00,8517.62.59,85176259,"Outros aparelhos para transmissão ou recepção de voz, imagem ou outros dados em rede com fio.",,21.056.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.056.01,8517.62.54 8517.62.55,85176254;85176255,Distribuidores de conexões para rede (“hubs”) e moduladores/demoduladores (“modens”).,,21.056.01,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.056.01,8517.62.54 8517.62.55,85176254;85176255,Distribuidores de conexões para rede (“hubs”) e moduladores/demoduladores (“modens”).,,21.056.01,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.057.00,8518,8518,"Microfones e seus suportes; alto-falantes, mesmo montados nos seus receptáculos, fones de ouvido (auscultadores), mesmo combinados com microfone e conjuntos ou sortidos constituídos por um microfone e um ou mais alto-falantes, amplificadores elétricos de audiofrequência, aparelhos elétricos de amplificação de som; suas partes e acessórios; exceto os de uso automotivo",,21.057.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.057.00,8518,8518,"Microfones e seus suportes; alto-falantes, mesmo montados nos seus receptáculos, fones de ouvido (auscultadores), mesmo combinados com microfone e conjuntos ou sortidos constituídos por um microfone e um ou mais alto-falantes, amplificadores elétricos de audiofrequência, aparelhos elétricos de amplificação de som; suas partes e acessórios; exceto os de uso automotivo",,21.057.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.058.00,8519 8522 8527.1,8519;8522;85271,Aparelhos de radiodifusão suscetíveis de funcionarem sem fonte externa de energia. Aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; partes e acessórios; exceto os de uso automotivo,,21.058.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.058.00,8519 8522 8527.1,8519;8522;85271,Aparelhos de radiodifusão suscetíveis de funcionarem sem fonte externa de energia. Aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; partes e acessórios; exceto os de uso automotivo,,21.058.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.059.00,8519.81.90,85198190,Outros aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; partes e acessórios; exceto os de uso automotivo,,21.059.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.059.00,8519.81.90,85198190,Outros aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; partes e acessórios; exceto os de uso automotivo,,21.059.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.060.00,8521.90.10,85219010,"Gravador-reprodutor e editor de imagem e som, em discos, por meio magnético, óptico ou optomagnético, exceto de uso automotivo",,21.060.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.060.00,8521.90.10,85219010,"Gravador-reprodutor e editor de imagem e som, em discos, por meio magnético, óptico ou optomagnético, exceto de uso automotivo",,21.060.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.061.00,8521.90.90,85219090,"Outros aparelhos videofônicos de gravação ou reprodução, mesmo incorporando um receptor de sinais videofônicos, exceto os de uso automotivo",,21.061.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.061.00,8521.90.90,85219090,"Outros aparelhos videofônicos de gravação ou reprodução, mesmo incorporando um receptor de sinais videofônicos, exceto os de uso automotivo",,21.061.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.062.00,8523.51.10,85235110,"Cartões de memória (""memorycards"")",,21.062.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.062.00,8523.51.10,85235110,"Cartões de memória (""memorycards"")",,21.062.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.063.00,8523.52,852352,"Cartões inteligentes (""smartcards""), exceto o item classificado no CEST 21.064.00",,21.063.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.063.00,8523.52,852352,"Cartões inteligentes (""smartcards""), exceto o item classificado no CEST 21.064.00",,21.063.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.064.00,8523.52,852352,"Cartões inteligentes (""sim cards"")",,21.064.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.064.00,8523.52,852352,"Cartões inteligentes (""sim cards"")",,21.064.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.065.00,8525.89.2,8525892,Câmeras fotográficas digitais e câmeras de vídeo,,21.065.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.065.00,8525.89.2,8525892,Câmeras fotográficas digitais e câmeras de vídeo,,21.065.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.066.00,8527.9,85279,"Outros aparelhos receptores para radiodifusão, mesmo combinados num invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, inclusive caixa acústica para Home Theaters classificados na posição 8518",,21.066.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.066.00,8527.9,85279,"Outros aparelhos receptores para radiodifusão, mesmo combinados num invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, inclusive caixa acústica para Home Theaters classificados na posição 8518",,21.066.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.067.00,8528.49.90 8528.59.00 8528.69,85284990;85285900;852869,"Monitores e projetores que não incorporem aparelhos receptores de televisão, policromáticos",,21.067.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.067.00,8528.49.90 8528.59.00 8528.69,85284990;85285900;852869,"Monitores e projetores que não incorporem aparelhos receptores de televisão, policromáticos",,21.067.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.067.01,8528.62.00,85286200,Projetores capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 84.71 e concebidos para serem utilizados com esta máquina,,21.067.01,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.067.01,8528.62.00,85286200,Projetores capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 84.71 e concebidos para serem utilizados com esta máquina,,21.067.01,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.068.00,8528.52.00,85285200,"Outros monitores capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 84.71 e concebidos para serem utilizados com esta máquina, policromáticos",,21.068.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.068.00,8528.52.00,85285200,"Outros monitores capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 84.71 e concebidos para serem utilizados com esta máquina, policromáticos",,21.068.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.069.00,8528.7,85287,"Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de CRT (tubo de raios catódicos)",,21.069.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.069.00,8528.7,85287,"Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de CRT (tubo de raios catódicos)",,21.069.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.070.00,8528.7,85287,"Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de LCD (Display de Cristal Líquido)",,21.070.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.070.00,8528.7,85287,"Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de LCD (Display de Cristal Líquido)",,21.070.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.071.00,8528.7,85287,"Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de Plasma",,21.071.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.071.00,8528.7,85287,"Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de Plasma",,21.071.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.072.00,8528.7,85287,Outros aparelhos receptores de televisão não dotados de monitores ou display de vídeo,,21.072.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.072.00,8528.7,85287,Outros aparelhos receptores de televisão não dotados de monitores ou display de vídeo,,21.072.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.073.00,8528.7,85287,"Outros aparelhos receptores de televisão não relacionados nos CEST 21.069.00, 21.070.00, 21.071.00 e 21.072.00",,21.073.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.073.00,8528.7,85287,"Outros aparelhos receptores de televisão não relacionados nos CEST 21.069.00, 21.070.00, 21.071.00 e 21.072.00",,21.073.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.074.00,9006.59,900659,Câmeras fotográficas dos tipos utilizadas para preparação de clichês ou cilindros de impressão,,21.074.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.074.00,9006.59,900659,Câmeras fotográficas dos tipos utilizadas para preparação de clichês ou cilindros de impressão,,21.074.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.075.00,9006.40.00,90064000,Câmeras fotográficas para filmes de revelação e copiagem instantâneas,,21.075.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.075.00,9006.40.00,90064000,Câmeras fotográficas para filmes de revelação e copiagem instantâneas,,21.075.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.076.00,9018.90.50,90189050,Aparelhos de diatermia,,21.076.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.076.00,9018.90.50,90189050,Aparelhos de diatermia,,21.076.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.077.00,9019.10.00,90191000,Aparelhos de massagem,,21.077.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.077.00,9019.10.00,90191000,Aparelhos de massagem,,21.077.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.078.00,9032.89.11,90328911,Reguladores de voltagem eletrônicos,,21.078.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.078.00,9032.89.11,90328911,Reguladores de voltagem eletrônicos,,21.078.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.079.00,9504.50.00,95045000,"Consoles e máquinas de jogos de vídeo, exceto os classificados na subposição 9504.30",,21.079.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.079.00,9504.50.00,95045000,"Consoles e máquinas de jogos de vídeo, exceto os classificados na subposição 9504.30",,21.079.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.080.00,8517.62.1,8517621,Multiplexadores e concentradores,,21.080.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.080.00,8517.62.1,8517621,Multiplexadores e concentradores,,21.080.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.081.00,8517.62.29,85176229,"Centrais automáticas privadas, de capacidade inferior ou igual a 25 ramais",,21.081.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.081.00,8517.62.29,85176229,"Centrais automáticas privadas, de capacidade inferior ou igual a 25 ramais",,21.081.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.082.00,8517.62.39,85176239,Outros aparelhos para comutação,,21.082.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.082.00,8517.62.39,85176239,Outros aparelhos para comutação,,21.082.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.083.00,8517.62.4,8517624,"Roteadores digitais, em redes com ou sem fio",,21.083.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.083.00,8517.62.4,8517624,"Roteadores digitais, em redes com ou sem fio",,21.083.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.084.00,8517.62.62,85176262,Aparelhos emissores com receptor incorporado de tecnologia celular,,21.084.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.084.00,8517.62.62,85176262,Aparelhos emissores com receptor incorporado de tecnologia celular,,21.084.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.085.00,8517.62.9,8517629,"Outros aparelhos de recepção, conversão e transmissão ou regeneração de voz, imagens ou outros dados, incluindo os aparelhos de comutação e roteamento",,21.085.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.085.00,8517.62.9,8517629,"Outros aparelhos de recepção, conversão e transmissão ou regeneração de voz, imagens ou outros dados, incluindo os aparelhos de comutação e roteamento",,21.085.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.086.00,8517.71.10,85177110,"Antenas próprias para telefones celulares portáteis, exceto as telescópicas",,21.086.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.086.00,8517.71.10,85177110,"Antenas próprias para telefones celulares portáteis, exceto as telescópicas",,21.086.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.087.00,8214.90 8510,821490;8510,"Aparelhos ou máquinas de barbear, máquinas de cortar o cabelo ou de tosquiar e aparelhos de depilar, e suas partes",,21.087.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.087.00,8214.90 8510,821490;8510,"Aparelhos ou máquinas de barbear, máquinas de cortar o cabelo ou de tosquiar e aparelhos de depilar, e suas partes",,21.087.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.088.00,8414.5,84145,"Ventiladores, exceto os de uso agrícola e do CEST 21.088.01",,21.088.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.088.00,8414.5,84145,"Ventiladores, exceto os de uso agrícola e do CEST 21.088.01",,21.088.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.088.01,8414.59.10,84145910,Microventiladores com área de carcaça inferior a 90 cm²,,21.088.01,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.088.01,8414.59.10,84145910,Microventiladores com área de carcaça inferior a 90 cm²,,21.088.01,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.089.00,8414.59.90,84145990,Ventiladores de uso agrícola,,21.089.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.089.00,8414.59.90,84145990,Ventiladores de uso agrícola,,21.089.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.090.00,8414.60.00,84146000,Coifas com dimensão horizontal máxima não superior a 120 cm,,21.090.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.090.00,8414.60.00,84146000,Coifas com dimensão horizontal máxima não superior a 120 cm,,21.090.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.091.00,8414.90.20,84149020,Partes de ventiladores ou coifas aspirantes,,21.091.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.091.00,8414.90.20,84149020,Partes de ventiladores ou coifas aspirantes,,21.091.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.092.00,8415.10 8415.8,841510;84158,"Máquinas e aparelhos de ar condicionado contendo um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluídos as máquinas e aparelhos em que a umidade não seja regulável separadamente",,21.092.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.092.00,8415.10 8415.8,841510;84158,"Máquinas e aparelhos de ar condicionado contendo um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluídos as máquinas e aparelhos em que a umidade não seja regulável separadamente",,21.092.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.093.00,8415.10.11,84151011,Aparelhos de ar-condicionado tipo Split System (sistema com elementos separados) com unidade externa e interna,,21.093.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.093.00,8415.10.11,84151011,Aparelhos de ar-condicionado tipo Split System (sistema com elementos separados) com unidade externa e interna,,21.093.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.094.00,8415.10.19,84151019,Aparelhos de ar-condicionado com capacidade inferior ou igual a 30.000 frigorias/hora,,21.094.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.094.00,8415.10.19,84151019,Aparelhos de ar-condicionado com capacidade inferior ou igual a 30.000 frigorias/hora,,21.094.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.095.00,8415.10.90,84151090,Aparelhos de ar-condicionado com capacidade acima de 30.000 frigorias/hora,,21.095.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.095.00,8415.10.90,84151090,Aparelhos de ar-condicionado com capacidade acima de 30.000 frigorias/hora,,21.095.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.096.00,8415.90.10,84159010,"Unidades evaporadoras (internas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora",,21.096.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.096.00,8415.90.10,84159010,"Unidades evaporadoras (internas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora",,21.096.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.097.00,8415.90.20,84159020,"Unidades condensadoras (externas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora",,21.097.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.097.00,8415.90.20,84159020,"Unidades condensadoras (externas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora",,21.097.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.098.00,8421.21.00,84212100,"Aparelhos elétricos para filtrar ou depurar água (purificadores de água refrigerados), exceto os itens classificados no CEST 21.098.01",,21.098.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.098.00,8421.21.00,84212100,"Aparelhos elétricos para filtrar ou depurar água (purificadores de água refrigerados), exceto os itens classificados no CEST 21.098.01",,21.098.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.098.01,8421.21.00,84212100,Outros aparelhos elétricos para filtrar ou depurar água,,21.098.01,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.098.01,8421.21.00,84212100,Outros aparelhos elétricos para filtrar ou depurar água,,21.098.01,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.099.00,8424.30.10 8424.30.90 8424.90.90,84243010;84243090;84249090,Lavadora de alta pressão e suas partes,,21.099.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.099.00,8424.30.10 8424.30.90 8424.90.90,84243010;84243090;84249090,Lavadora de alta pressão e suas partes,,21.099.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.100.00,8467.21.00,84672100,Furadeiras elétricas,,21.100.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.100.00,8467.21.00,84672100,Furadeiras elétricas,,21.100.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.101.00,8516.2,85162,Aparelhos elétricos para aquecimento de ambientes,,21.101.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.101.00,8516.2,85162,Aparelhos elétricos para aquecimento de ambientes,,21.101.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.102.00,8516.31.00,85163100,Secadores de cabelo,,21.102.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.102.00,8516.31.00,85163100,Secadores de cabelo,,21.102.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.103.00,8516.32.00,85163200,Outros aparelhos para arranjos do cabelo,,21.103.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.103.00,8516.32.00,85163200,Outros aparelhos para arranjos do cabelo,,21.103.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.104.00,8527,8527,"Aparelhos receptores para radiodifusão, mesmo combinados num mesmo invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, exceto os classificados na posição 8527.1, 8527.2 e 8527.9 que sejam de uso automotivo",,21.104.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.104.00,8527,8527,"Aparelhos receptores para radiodifusão, mesmo combinados num mesmo invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, exceto os classificados na posição 8527.1, 8527.2 e 8527.9 que sejam de uso automotivo",,21.104.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.105.00,8479.60.00,84796000,Climatizadores de ar,,21.105.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.105.00,8479.60.00,84796000,Climatizadores de ar,,21.105.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.106.00,8415.90.90,84159090,"Outras partes para máquinas e aparelhos de ar-condicionado que contenham um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluindo as máquinas e aparelhos em que a umidade não seja regulável separadamente",,21.106.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.106.00,8415.90.90,84159090,"Outras partes para máquinas e aparelhos de ar-condicionado que contenham um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluindo as máquinas e aparelhos em que a umidade não seja regulável separadamente",,21.106.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.107.00,8525.89.1,8525891,Câmeras de televisão,,21.107.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.107.00,8525.89.1,8525891,Câmeras de televisão,,21.107.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.108.00,8423.10.00,84231000,Balanças de uso doméstico,,21.108.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.108.00,8423.10.00,84231000,Balanças de uso doméstico,,21.108.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.109.00,8540,8540,"Tubos e válvulas, eletrônicos, de cátodo quente, cátodo frio ou fotocátodo (por exemplo, tubos e válvulas, de vácuo, de vapor ou de gás, ampolas retificadoras de vapor de mercúrio, tubos catódicos, tubos e válvulas para câmeras de televisão)",,21.109.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.109.00,8540,8540,"Tubos e válvulas, eletrônicos, de cátodo quente, cátodo frio ou fotocátodo (por exemplo, tubos e válvulas, de vácuo, de vapor ou de gás, ampolas retificadoras de vapor de mercúrio, tubos catódicos, tubos e válvulas para câmeras de televisão)",,21.109.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.110.00,8517,8517,"Aparelhos elétricos para telefonia; outros aparelhos para transmissão ou recepção de voz, imagens ou outros dados, incluídos os aparelhos para comunicação em redes por fio ou redes sem fio, tal como uma rede local (LAN) ou uma rede de área estendida (WAN), incluídas suas partes, exceto os de uso automotivo, os classificados nos códigos NCM/SH 8517.62.51, 8517.62.52 e 8517.62.53 e no código CEST 21.127.00",,21.110.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.110.00,8517,8517,"Aparelhos elétricos para telefonia; outros aparelhos para transmissão ou recepção de voz, imagens ou outros dados, incluídos os aparelhos para comunicação em redes por fio ou redes sem fio, tal como uma rede local (LAN) ou uma rede de área estendida (WAN), incluídas suas partes, exceto os de uso automotivo, os classificados nos códigos NCM/SH 8517.62.51, 8517.62.52 e 8517.62.53 e no código CEST 21.127.00",,21.110.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.111.00,8517,8517,"Interfones, seus acessórios, tomadas e “plugs”",,21.111.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.111.00,8517,8517,"Interfones, seus acessórios, tomadas e “plugs”",,21.111.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.112.00,8529,8529,Partes reconhecíveis como exclusiva ou principalmente destinadas aos aparelhos das posições 8525 a 8528; exceto as de uso automotivo,,21.112.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.112.00,8529,8529,Partes reconhecíveis como exclusiva ou principalmente destinadas aos aparelhos das posições 8525 a 8528; exceto as de uso automotivo,,21.112.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.113.00,8531,8531,"Aparelhos elétricos de sinalização acústica ou visual (por exemplo, campainhas, sirenes, quadros indicadores, aparelhos de alarme para proteção contra roubo ou incêndio); exceto os de uso automotivo e os classificados nas posições 8531.10 e 8531.80.00.",,21.113.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.113.00,8531,8531,"Aparelhos elétricos de sinalização acústica ou visual (por exemplo, campainhas, sirenes, quadros indicadores, aparelhos de alarme para proteção contra roubo ou incêndio); exceto os de uso automotivo e os classificados nas posições 8531.10 e 8531.80.00.",,21.113.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.114.00,8531.10,853110,"Aparelhos elétricos de alarme, para proteção contra roubo ou incêndio e aparelhos semelhantes, exceto os de uso automotivo",,21.114.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.114.00,8531.10,853110,"Aparelhos elétricos de alarme, para proteção contra roubo ou incêndio e aparelhos semelhantes, exceto os de uso automotivo",,21.114.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.115.00,8531.80.00,85318000,"Outros aparelhos de sinalização acústica ou visual, exceto os de uso automotivo",,21.115.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.115.00,8531.80.00,85318000,"Outros aparelhos de sinalização acústica ou visual, exceto os de uso automotivo",,21.115.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.116.00,8534.00,853400,"Circuitos impressos, exceto os de uso automotivo",,21.116.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.116.00,8534.00,853400,"Circuitos impressos, exceto os de uso automotivo",,21.116.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.117.00,8541.41.11 8541.41.21,85414111;85414121,"Diodos emissores de luz (LED), exceto diodos “laser”",,21.117.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.117.00,8541.41.11 8541.41.21,85414111;85414121,"Diodos emissores de luz (LED), exceto diodos “laser”",,21.117.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.118.00,8543.70.92,85437092,Eletrificadores de cercas eletrônicos,,21.118.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.118.00,8543.70.92,85437092,Eletrificadores de cercas eletrônicos,,21.118.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.119.00,9030.3,90303,"Aparelhos e instrumentos para medida ou controle da tensão, intensidade, resistência ou da potência, sem dispositivo registrador; exceto os de uso automotivo",,21.119.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.119.00,9030.3,90303,"Aparelhos e instrumentos para medida ou controle da tensão, intensidade, resistência ou da potência, sem dispositivo registrador; exceto os de uso automotivo",,21.119.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.120.00,9030.89,903089,"Analisadores lógicos de circuitos digitais, de espectro de frequência, frequencímetros, fasímetros, e outros instrumentos e aparelhos de controle de grandezas elétricas e detecção",,21.120.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.120.00,9030.89,903089,"Analisadores lógicos de circuitos digitais, de espectro de frequência, frequencímetros, fasímetros, e outros instrumentos e aparelhos de controle de grandezas elétricas e detecção",,21.120.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.121.00,9107.00,910700,"Interruptores horários e outros aparelhos que permitam acionar um mecanismo em tempo determinado, munidos de maquinismo de aparelhos de relojoaria ou de motor síncrono",,21.121.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.121.00,9107.00,910700,"Interruptores horários e outros aparelhos que permitam acionar um mecanismo em tempo determinado, munidos de maquinismo de aparelhos de relojoaria ou de motor síncrono",,21.121.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.122.00,9405,9405,"Aparelhos de iluminação (incluídos os projetores) e suas partes, não especificados nem compreendidos em outras posições; anúncios, cartazes ou tabuletas e placas indicadoras luminosos, e artigos semelhantes, contendo uma fonte luminosa fixa permanente, e suas partes não especificadas nem compreendidas em outras posições, com exceção dos itens classificados nos CEST 21.123.00, 21.124.00 e 21.125.00",,21.122.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.122.00,9405,9405,"Aparelhos de iluminação (incluídos os projetores) e suas partes, não especificados nem compreendidos em outras posições; anúncios, cartazes ou tabuletas e placas indicadoras luminosos, e artigos semelhantes, contendo uma fonte luminosa fixa permanente, e suas partes não especificadas nem compreendidas em outras posições, com exceção dos itens classificados nos CEST 21.123.00, 21.124.00 e 21.125.00",,21.122.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.123.00,9405.1 9405.9,94051;94059,"Lustres e outros aparelhos elétricos de iluminação, próprios para serem suspensos ou fixados no teto ou na parede, exceto os dos tipos utilizados na iluminação pública; e suas partes",,21.123.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.123.00,9405.1 9405.9,94051;94059,"Lustres e outros aparelhos elétricos de iluminação, próprios para serem suspensos ou fixados no teto ou na parede, exceto os dos tipos utilizados na iluminação pública; e suas partes",,21.123.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.124.00,9405.2 9405.9,94052;94059,"Abajures de cabeceiras, de escritório e lampadários de interior, elétricos e suas partes",,21.124.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.124.00,9405.2 9405.9,94052;94059,"Abajures de cabeceiras, de escritório e lampadários de interior, elétricos e suas partes",,21.124.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.125.00,9405.4 9405.9,94054;94059,"Outras luminárias e aparelhos de iluminação, elétricos, e suas partes",,21.125.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.125.00,9405.4 9405.9,94054;94059,"Outras luminárias e aparelhos de iluminação, elétricos, e suas partes",,21.125.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.126.00,8542.31.90,85423190,Microprocessador,,21.126.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.126.00,8542.31.90,85423190,Microprocessador,,21.126.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 15/07,CEST 21.127.00,8517.62.77,85176277,"Aparelho emissor com receptor incorporado, digital, com tecnologias de transmissão/recepção sem fio, tela sensível ao toque “smartwatch”",,21.127.00,2026-10-01,,qualquer
+SP,MS,Prot. ICMS 15/07,CEST 21.127.00,8517.62.77,85176277,"Aparelho emissor com receptor incorporado, digital, com tecnologias de transmissão/recepção sem fio, tela sensível ao toque “smartwatch”",,21.127.00,2026-10-01,,qualquer
+SP,AL,Prot. ICMS 13/07,CEST 22.001.00,2309,2309,Ração tipo “pet” para animais domésticos,,22.001.00,,,qualquer
+SP,MS,Prot. ICMS 13/07,CEST 22.001.00,2309,2309,Ração tipo “pet” para animais domésticos,,22.001.00,,,qualquer
 SP,MG,Prot. ICMS 28/09,CEST 17.001.00,1704.90.10,17049010,"Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.005.00",,17.001.00,2026-03-01,,qualquer
 SP,MG,Prot. ICMS 28/09,CEST 17.001.01,1704.90.10,17049010,"Chocolate branco, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados no CEST 17.005.00",,17.001.01,2026-03-01,,qualquer
 SP,MG,Prot. ICMS 28/09,CEST 17.002.00,1806.31.10,18063110,"Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg",,17.002.00,2026-03-01,,qualquer
@@ -345,6 +652,31 @@ SP,MG,Prot. ICMS 28/09,CEST 17.105.01,1702,1702,"Outros açúcares, em embalagen
 SP,MG,Prot. ICMS 28/09,CEST 17.105.02,1702,1702,"Outros açúcares, em embalagens de conteúdo superior a 5 kg",,17.105.02,2026-03-01,,qualquer
 SP,MG,Prot. ICMS 28/09,CEST 17.107.01,2101.1,21011,"Extratos, essências e concentrados de café e preparações à base destes extratos, essências ou concentrados ou à base de café, em cápsulas",,17.107.01,2026-03-01,,qualquer
 SP,MG,Prot. ICMS 28/09,CEST 17.108.01,2101.20,210120,"Extratos, essências e concentrados de chá ou de mate e preparações à base destes extratos, essências ou concentrados ou à base de chá ou de mate, em cápsulas",,17.108.01,2026-03-01,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.001.00,2205 2208.90.00,2205;22089000,"Aperitivos, amargos, bitter e similares",,02.001.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.002.00,2208.90.00,22089000,Batida e similares,,02.002.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.003.00,2208.90.00,22089000,Bebida ice,,02.003.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.004.00,2207.20 2208.40.00,220720;22084000,Cachaça e aguardentes,,02.004.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.005.00,2205 2206.00.90 2208.90.00,2205;22060090;22089000,Catuaba e similares,,02.005.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.006.00,2208.20.00,22082000,"Conhaque, brandy e similares",,02.006.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.007.00,2206.00.90 2208.90.00,22060090;22089000,Cooler,,02.007.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.008.00,2208.50.00,22085000,Gim (gin) e genebra,,02.008.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.009.00,2205 2206.00.90 2208.90.00,2205;22060090;22089000,Jurubeba e similares,,02.009.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.010.00,2208.70.00,22087000,Licores e similares,,02.010.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.011.00,2208.20.00,22082000,Pisco,,02.011.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.012.00,2208.40.00,22084000,Rum,,02.012.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.013.00,2206.00.90,22060090,Saquê,,02.013.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.014.00,2208.90.00,22089000,Steinhaeger,,02.014.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.015.00,2208.90.00,22089000,Tequila,,02.015.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.016.00,2208.30,220830,Uísque,,02.016.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.017.00,2205,2205,Vermute e similares,,02.017.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.018.00,2208.60.00,22086000,Vodka,,02.018.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.019.00,2208.90.00,22089000,Derivados de vodka,,02.019.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.020.00,2208.90.00,22089000,Arak,,02.020.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.021.00,2208.20.00,22082000,Aguardente vínica / grappa,,02.021.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.022.00,2206.00.10,22060010,Sidra e similares,,02.022.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.023.00,2205 2206.00.90 2208.90.00,2205;22060090;22089000,Sangrias e coquetéis,,02.023.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.024.00,2204,2204,"Vinhos de uvas frescas, incluindo os vinhos enriquecidos com álcool; mostos de uvas.",,02.024.00,,,qualquer
+SP,BA,Prot. ICMS 107/09,CEST 02.999.00,2205 2206 2207 2208,2205;2206;2207;2208,Outras bebidas alcoólicas não especificadas nos itens anteriores,,02.999.00,,,qualquer
 SP,AP,Prot. ICMS 114/11,CEST 17.001.00,1704.90.10,17049010,"Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.005.00",,17.001.00,2026-03-01,,qualquer
 SP,AP,Prot. ICMS 114/11,CEST 17.001.01,1704.90.10,17049010,"Chocolate branco, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados no CEST 17.005.00",,17.001.01,2026-03-01,,qualquer
 SP,AP,Prot. ICMS 114/11,CEST 17.002.00,1806.31.10,18063110,"Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg",,17.002.00,2026-03-01,,qualquer
@@ -1254,6 +1586,77 @@ SP,RJ,Prot. ICMS 136/13,109,9107.00,910700,"Interruptores horários e outros apa
 SP,RJ,Prot. ICMS 136/13,110,9405,9405,"Aparelhos de iluminação (incluídos os projetores) e suas partes, não especificados nem compreendidos em outras posições; anúncios, cartazes ou tabuletas e placas indicadoras luminosos, e artigos semelhantes, contendo uma fonte luminosa fixa permanente, e suas partes não especificadas nem compreendidas em outras posições, com exceção dos itens classificados nos CEST 21.123.00, 21.124.00 e 21.125.00",,21.122.00;21.123.00;21.124.00;21.125.00,,,
 SP,RJ,Prot. ICMS 136/13,111,9405.10 9405.9,940510;94059,"Lustres e outros aparelhos elétricos de iluminação, próprios para serem suspensos ou fixados no teto ou na parede, exceto os dos tipos utilizados na iluminação pública, e suas partes",,21.122.00;21.123.00;21.124.00;21.125.00,,,
 SP,RJ,Prot. ICMS 136/13,112,9405.2 9405.9,94052;94059,"Abajures de cabeceira, de escritório e lampadários de interior, elétricos e suas partes",,21.122.00;21.123.00;21.124.00;21.125.00,,,
+SP,RS,Prot. ICMS 99/07,1,3916.20.0,3916200,Monofilamentos de Polímeros de Cloreto de Vinila,,10.005.00;19.002.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,2,3918.10.00,39181000,Protetores de caçamba de uso automotivo,,01.003.00;10.007.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,3,3923.30.00,39233000,Reservatório de óleo para veículos automotores,,01.004.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,4,3926.30.00,39263000,"Frisos, decalques, molduras e acabamentos para veículos automotores",,01.005.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,5,4010.3,40103,Correias de Transmissão,,01.006.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,6,4016.10.10,40161010,"Partes de veículos automotores dos capítulos 84, 85 ou 90",,01.008.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,7,4016.93.00,40169300,"Juntas, Gaxetas e Semelhantes",,01.007.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,8,5903.90.00,59039000,"Outros tecidos impregnados, revestidos, recobertos ou estratificados, com plástico (exceto os da posição 5902) para uso automotivo",,01.010.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,9,4016.99.90,40169990,Jogo de tapetes soltos para uso automotivo,,01.009.00;08.001.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,10,6306.1,63061,Encerados e toldos de uso automotivo,,01.012.00;28.060.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,11,6506.10.00,65061000,"Capacetes e artefatos de uso semelhante, de proteção (para uso em motocicletas, incluídos ciclomotores)",,01.013.00;28.060.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,12,6812.90.10,68129010,"Juntas e Outros elementos (de amianto) com função semelhante de vedação, para veículos automotores",,,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,13,6813,6813,"Guarnições de fricção (por exemplo: placas, rolos, tiras, segmentos, discos, anéis, pastilhas), não montadas, para freios (travões), embreagens ou qualquer outro mecanismo de fricção, à base de amianto (asbesto), de outras substâncias minerais ou de celulose, mesmo combinadas com têxteis ou outras matérias",,01.014.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,14,7007.11.00,70071100,Vidros temperados de dimensões e formatos que permitam a sua aplicação em automóveis ou outros veículos,,01.015.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,15,7007.21.00,70072100,Vidros formados de folhas contra coladas de dimensões e formatos que permitam a sua aplicação em automóveis ou outros veículos,,01.015.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,16,7009.10.00,70091000,Espelhos retrovisores para veículos automotores,,01.016.00;10.080.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,17,7014.00.0,7014000,"Lentes de faróis, lanternas e outros utensílios",,01.017.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,18,7311.00.00,73110000,Reservatório de ar comprimido para veículos automotores,,01.018.00;01.019.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,19,7320,7320,"Molas e folhas de molas, de ferro ou aço para uso automotivo",,01.020.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,20,7322.1,73221,Radiadores e suas partes de uso automotivo,,,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,21,7325,7325,"Outras obras moldadas, de ferro fundido, ferro ou aço para uso automotivo (exceto posição 7325.91.00)",,01.021.00;10.061.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,22,7806.00.0,7806000,Peso para balanceamento de roda de uso automotivo,,01.022.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,23,8007.00.00,80070000,Peso para balanceamento de roda e outros utensílios de estanho,,,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,24,8301.20.00,83012000,Fechaduras dos tipos utilizadas em veículos automotores,,01.024.00;10.075.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,25,8302.30.00,83023000,"Outras guarnições, ferragens e artefatos semelhantes para veículos automotores",,01.026.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,26,8407.3,84073,Motores de pistão alternativo dos tipos utilizados para propulsão de veículos do capítulo 87 (ignição por centelha),,01.028.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,27,8408.20,840820,Motores dos tipos utilizados para propulsão de veículos do capítulo 87 (ignição por compressão),,01.029.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,28,8409,8409,Partes reconhecíveis como exclusiva ou principalmente destinadas aos motores das posições 8407 ou 8408 (exceto posição 8409.10.00),,01.030.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,29,8413.30,841330,"Bombas para combustíveis, lubrificantes ou líquidos de arrefecimento, próprias para motores de ignição por centelha (faísca) ou por compressão",,01.032.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,30,8413.91.00,84139100,Partes das bombas do código 8413.30,,,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,31,8414.10.00,84141000,Bombas de vácuo,,01.033.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,32,8414.80.2,8414802,Turbo compressores de ar para uso automotivo,,01.034.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,33,8415.20,841520,Máquinas e aparelhos de ar condicionado do tipo dos utilizados para o conforto do passageiro nos veículos automotores,,01.036.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,34,8421.23.00,84212300,Aparelho para filtrar óleos minerais nos motores de ignição por centelha (faísca) ou por compressão,,01.037.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,35,8421.29.90,84212990,Outros (exclusivamente filtros a vácuo),,01.038.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,36,8421.31.00,84213100,Filtros de entrada de ar para motores de ignição por centelha (faísca) ou por compressão,,01.041.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,37,8421.39.20,84213920,Depuradores por conversão catalítica de gases de escape de veículos,,,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,38,8425.42.00,84254200,Macacos hidráulicos para uso automotivo,,01.043.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,39,8482,8482,"Rolamentos de esferas, de roletes ou de agulhas",,01.049.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,40,8483,8483,"Arvores (veios) de transmissão [incluídas as árvores de excêntricos (cames) e virabrequins (cambotas)] e manivelas; mancais (chumaceiras) e ""bronzes""; engrenagens e rodas de fricção; eixos de esferas ou de roletes; redutores, multiplicadores, caixas de transmissão e variadores de velocidade, incluídos os conversores de torque (binários); volantes e polias, incluídas as polias para cadernais; embreagens e dispositivos de acoplamento, incluídas as juntas de articulação",,01.050.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,41,8484,8484,"Juntas metaloplásticas; jogos ou sortidos de juntas de composições diferentes, apresentados em bolsas, envelopes ou embalagens semelhantes; juntas de vedação, mecânicas",,01.051.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,42,8507.10.00,85071000,"Acumuladores elétricos de chumbo, do tipo utilizado para o arranque de motores de pistão (baterias)",,01.053.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,43,8511,8511,"Aparelhos e dispositivos elétricos de ignição ou de arranque para motores de ignição por centelha (faísca) ou por compressão (por exemplo: magnetos, dínamos-magnetos, bobinas de ignição, velas de ignição ou de aquecimento, motores de arranque); geradores (dínamos e alternadores, por exemplo) e conjuntores-disjuntores utilizados com estes motores",,01.054.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,44,8512.20,851220,Outros aparelhos de iluminação ou de sinalização visual,,01.055.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,45,8512.30.00,85123000,Aparelhos de sinalização acústica,,01.100.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,46,8512.40,851240,"Limpadores de pára-brisas, degeladores e desembaçadores",,01.055.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,47,8512.90,851290,"Partes (Aparelhos elétricos de iluminação ou de sinalização (exceto os da posição 8539), limpadores de pára-brisas, degeladores e desembaçadores elétricos, dos tipos utilizados em ciclos e automóveis)",,01.055.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,48,8518,8518,"Microfones e seus suportes; autofalantes, mesmo montados nos seus receptáculos, fones de ouvido (auscultadores), mesmo combinados com microfone; amplificadores elétricos de audiofreqüencia, aparelhos elétricos de amplificação de som (de uso em veículos automotores)",,01.057.00;01.058.00;21.057.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,49,8519,8519,"Toca-discos, eletrofones, toca-fitas (leitores de cassete) e outros aparelhos de reprodução de som, sem dispositivo de gravação de som (de uso em veículos automotores)",,01.059.00;21.058.00;21.059.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,50,8525.10.10,85251010,Aparelhos transmissores (emissores) de radiotelefonia ou radiotelegrafia (rádio receptor/transmissor),,28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,51,8527.2,85272,"Aparelhos receptores de radio difusão que só funcionam com fonte externa de energia, dos tipos utilizados nos veículos automotores",,01.061.00;01.062.00;21.104.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,52,8529.10.90,85291090,Outras (antena para veículos automotores),,01.063.00;21.112.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,53,8535.30.11,85353011,Selecionadores e interruptores não automáticos para uso automotivo,,01.065.00;12.003.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,54,8536.10.00,85361000,Fusíveis e corta-circuito de fusíveis para uso automotivo,,01.066.00;12.004.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,55,85.36.20.00,85362000,Disjuntores para uso automotivo,,01.067.00;12.004.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,56,8536.4,85364,Relés para uso automotivo,,01.068.00;12.004.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,57,8539.10,853910,"Faróis e projetores, em unidades seladas, para uso automotivo",,01.070.00;09.001.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,58,8539.2,85392,"Outras lâmpadas e tubos de incandescência, exceto de raios ultravioleta ou infravermelhos (Exceto: 8539.29)",,01.071.00;09.001.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,59,8544.30.00,85443000,Jogos de fios para velas de ignição e outros jogos de fios utilizados em quaisquer veículos,,01.073.00;12.007.00;28.063.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,60,8707,8707,"Carroçarias para os veículos automóveis das posições 8701 a 8705, incluídas as cabinas",,01.074.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,61,8708,8708,Partes e acessórios dos veículos automóveis das posições 8701 a 8705,,01.075.00;01.090.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,62,8714.1,87141,Partes e acessórios para veículos da posição 8711,,01.076.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,63,8716.90.90,87169090,"Reboques e semi-reboques, para quaisquer veículos (engate traseiro)",,01.077.00;01.127.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,64,9029,9029,"Contadores (por exemplo: contadores de voltas, contadores de produção, taxímetros, totalizadores de caminho percorrido, podômetros); indicadores de velocidade e tacômetros, exceto os das posições 9014 ou 9015",,01.080.00;28.057.00;28.058.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,65,9104.00.00,91040000,"Relógios para painéis de instrumentos e relógios semelhantes, para uso automotivo (exceto veículos aéreos, embarcações ou outros veículos)",,01.084.00;28.058.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,66,9401.20.00,94012000,Assentos dos tipos utilizados em veículos automóveis,,01.085.00;28.061.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,67,9401.90,940190,Partes e peças para assentos dos tipos utilizados em veículos automotores,,28.061.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,68,9026.10.19,90261019,Medidores de nível,,01.078.00;28.057.00;28.058.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,69,9026.20.10,90262010,Manômetros,,01.079.00;28.057.00;28.058.00,,,industrial_ou_importador
+SP,RS,Prot. ICMS 99/07,70,9032.89.2,9032892,Contadores eletrônicos do tipo dos utilizados em veículos automóveis,,01.083.00;28.057.00;28.058.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 69/07,cláusula 1ª,2309,2309,rações tipo “pet” para cães e gatos,,22.001.00,,,industrial_ou_importador
 SP,MT,Prot. ICMS 8/08,III,8415.10 8415.81.10 8415.82.10 8418.69.40,841510;84158110;84158210;84186940,Máquinas e aparelhos de ar-condicionado e depuradores,,21.092.00;21.093.00;21.094.00;21.095.00,2008-11-01,,qualquer
 SP,MT,Prot. ICMS 8/08,XII,8510.10.00 8510.20.00 8510.30.00,85101000;85102000;85103000,"Aparelhos de barbear, cortar cabelo ou tosquiar, depilar",,21.087.00,,,qualquer
 SP,MT,Prot. ICMS 8/08,XIV,8519.81.10,85198110,Aparelho de reprodução de som,,21.058.00,,,qualquer
@@ -1266,6 +1669,194 @@ SP,MT,Prot. ICMS 8/08,XX,7321.11.00,73211100,"Aparelhos para cozinhar e aquecedo
 SP,MT,Prot. ICMS 8/08,XXI,8516.50.00,85165000,Fornos de micro-ondas,,21.045.00,,,qualquer
 SP,MT,Prot. ICMS 8/08,XXII,8516.31.00,85163100,Secadores de cabelo,,21.102.00,,,qualquer
 SP,MT,Prot. ICMS 8/08,XXIII,8516.32.00,85163200,Outros aparelhos para arranjos do cabelo,,21.103.00,,,qualquer
+SP,PE,Prot. ICMS 98/08,cláusula 1ª,2309,2309,"rações tipo ""pet"" para animais domésticos",,22.001.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,25.202.000,2520200,GESSO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,27.150.000,2715000,CIMENTO ASFALTICO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,27.100.092,2710009,AGUA RAZ,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,32.149.000,3214900,ARGAMASSA /REJUNTAMENTO/GRAUTH,,10.003.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,34.012.090,3401209,PASTA LUBRIFICANTE,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,35.069.900,3506990,ESPUMA DE PULIURETANO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,38.081.010,3808101,PENETROL CONTRA CUPIM,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,39.073.019,3907301,ARGAMASSA REJUNTE EPOXI,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,39.091.000,3909100,RESINA DE POLIURETANO P/ ASSOALHO (SYNTEKO),,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,3917,3917,"TUBOS, MANGUEIRAS EM GERAL, REGISTROS, BOLSAS, SPUDS, GRELHAS, TORNEIRAS e CONDUÍTES (ELETRODUTOS), TODOS DE PLÁSTICO.",,10.006.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,3917,3917,"CONEXÕES, SIFÕES (INCLUSIVE CAIXAS SIFONADAS), VÁLVULAS, ADAPTADORES, BUCHAS, CAPS, COLARES, CONECTORES, CURVAS, FLANGES, JOELHOS, JUNÇÕES, LUVAS, JUNTAS, NIPLES, VÁLVULAS, PLUGUES, PONTEIRAS, PROLONGAMENTOS, REDUÇÕES, TES, CACHIMBOS, CRUZETAS, UNIÕES, ENGATES e KIT'S CAVALETES, TODOS DE PLÁSTICO (ACESSÓRIOS)",,10.006.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,39.201.000,3920100,"TIRA E PELICULA, DE PLASTICOS NÃO ALVEOLARES LONA PLASTICA",,10.009.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,39.211.900,3921190,MANTA PARA ISOLACAO TERMICA,,10.009.00;10.010.00;10.011.00;10.012.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,3922,3922,"BIDÊS, BANHEIRAS, SANITÁRIOS, BACIAS SANITÁRIAS, LAVATÓRIOS, ASSENTOS, , TAMPAS, MICTÓRIOS, COLUNAS, CAIXAS DE DESCARGA, TANQUES, TODOS DE PLÁSTICO",,10.013.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,39.249.000,3924900,CAIXA TERMICA/GARRAFA TERMICA,,10.014.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,39.259.000,3925900,"CONEXOES P/CANALETA DE FIO, BOCAL P/ PVC P/ CALHA D'AGUA, CABECEIRA PVC P/ CALHA D'AGUA, EMENDA PVC P/ CALHA D'AGUA, SUPORTE PVC P/ CALHA D'AGUA E COTOVELO PVC P/ CALHA D'AGUA",,10.016.00;10.017.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,39.269.090,3926909,PLACA P/ INTERRUPTOR LUZ ESPACADOR PLASTICO P/ BLOCO VIDRO BANDEJA PLASTICA,,10.020.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,40.091.000,4009100,LIGACAO FLEXIVEL,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,4418,4418,"PORTAS, PORTAIS, POSTIGOS, JANELAS, VENEZIANAS e ARCOS, TODOS DE MADEIRA",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,68.042.119,6804211,DISCO DIAMANTADO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,68.041.000,6804100,DISCO DE CORTE,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,68.051.000,6805100,LIXA FERRO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,68.052.000,6805200,LIXA D'AGUA /LIXA MASSA /LIXA FRECUT,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,68.053.010,6805301,LIXA RESINITE,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,68.053.020,6805302,LIXA DISCO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,68.053.090,6805309,LIXA ACABAMENTO ANTI-DERRAPANTE ESPONJA ABRASIVA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,68.071.000,6807100,MANTA ASFALTICA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,6908,6908,"PISOS, AZULEJOS, FAIXAS, RODAPÉS E OUTROS REVESTIMENTOS, TODOS DE CERÂMICA",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,6910,6910,"PIAS, LAVATÓRIOS, BACIAS, CUBAS, COLUNAS, BANHEIRAS, BIDÊS, SANITÁRIOS, TAMPAS, CAIXAS DE DESCARGA, MICTÓRIOS, CONJUNTOS, PAPELEIRAS, SABONETEIRAS e TANQUES, TODOS DE CERÂMICA",,10.031.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,6912,6912,"LOUÇAS e OUTROS ARTIGOS DE USO DOMÉSTICO E ARTIGOS DE HIGIENE OU DE TOUCADOR (ACESSÓRIOS, CABIDES, LAVATÓRIOS, PAPELEIRAS), TODOS DE CERÂMICA",,10.032.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,7005,7005,VIDROS,,10.035.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,70.169.000,7016900,BLOCO VIDRO/TIJOLO DE VIDRO/TELHA DE VIDRO,,10.039.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,72.104.190,7210419,BOBINA ZINCADA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,72.123.000,7212300,BOBINA GALVANIZADA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,72.142.000,7214200,"FERRO C-60, CA-50 VER OUTROS",,10.040.00;10.042.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,72.171.090,7217109,ARAME RECOZIDO,,10.044.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,72.172.090,7217209,ARAME GALVANIZADO,,10.045.01,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73.063.000,7306300,TUBO GALVANIZADO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73.066.000,7306600,TUBO ELETRODUTO GALVANIZADO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73.071.910,7307191,CONEXOES GALVANIZADAS,,10.046.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73.089.090,7308909,ABRAÇADEIRAS,,10.048.00;10.050.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73.102.190,7310219,CUBAS INOX,,10.051.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73.239.300,7323930,GRELHAS INOX,,10.059.00;10.059.01,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73.241.000,7324100,"CUBAS INOX, MICTORIO INOX, PIAS INOX, TANQUES INOX",,10.060.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73.261.900,7326190,"RALOS INOX, CAIXA DE LUZ ESMALTADA P/ INTERRUPTORES",,10.062.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73.269.000,7326900,"CAIXA PADRAO LUZ, HASTE TERRA~",,10.062.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73.269.000,7326900,"SUPORTE ZINCADO P/ CALHA, EXTENSOR P/ ROLO",,10.062.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73.269.002,7326900,CALHA PROTETORA INOX,,10.062.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,74.111.010,7411101,TUBO DE COBRE,,10.064.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,74.111.090,7411109,TUBO LIGAÇAO DE METAL,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,74.112.110,7411211,TUBO LIGACAO P/ BACIA AJUST'AVEL,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,7308,7308,"PORTAS, PORTAIS, POSTIGOS, JANELAS, VITRÔS, VENEZIANAS e ARCOS, TODOS DE FERRO OU AÇO",,10.041.00;10.041.01;10.047.00;10.048.00;10.049.00;10.050.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,74.122.000,7412200,"VALVULA P/ LAVATORIO, P/ PIA, P/ TANQUE, SIFAO METALICO, ANEL BORRACHA P/ SIFAO ECONEXOES DE COBRE",,10.065.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,74.153.200,7415320,PARAFUSOS P/ FIXAÇAO,,10.066.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,74.182.000,7418200,"SOBONETEIRAS METAL, PAPELEIRAS DE METAL, PRATELEIRAS DE METAL, TOALHEIROS DE METAL, ALÇA APOIO DE METAL, CHUVEIRO DUCHA DE METAL, DUCHA DE METAL C/ REGISTRO, DUCHA METAL S/ REGISTRO KIT ACESSORIOS",,10.067.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,83.011.000,8301100,CADEADOS,,10.075.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,83.014.000,8301400,FECHADURAS E TRAVAS,,10.075.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,83.016.000,8301600,MAÇANETAS,,10.075.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,83.021.000,8302100,DOBRADIÇAS FIXADOR P/ PORTA,,10.076.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,8.307.900,307900,TUBO LIGAÇÃO FLEXIVEL,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,84.191.100,8419110,AQUECEDOR A GAS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,8481,8481,"METAIS HIDRO-SANITÁRIOS: TORNEIRAS, SIFÕES, VÁLVULAS, REGISTROS, MISTURADORES, ENGATES, DUCHAS FRIAS E CUBAS",,10.079.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85.041.000,8504100,REATOR,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85.161.000,8516100,AQUECEDOR ELETRICO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85.167.990,8516799,"CHUVEIRO ELETRICO, DUCHA ELETRICA E TORNEIRA ELETRICA",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85.168.010,8516801,"RESISTENCIA P/ CHUVEIRO, RESISITENCIA P/ DUCHA E RESISTECIA P/ TORNEIRA",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85.359.000,8535900,CONECTORES E TERMINAIS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,8536,8536,"APARELHOS PARA INTERRUPÇÃO, SECCIONAMENTO, PROTEÇÃ O, DERIVAÇÃO, LIGAÇÃO OU CONEXÃO DE CIRCUITOS ELÉTRICOS, INCLUSIVE FUSÍVEIS E RELÉS, PARA TENSÃO INFERIOR A 1.000 VOLTS: INTERRUPTORES, DISJUNTORES, TOMADAS, PINOS, CHAVES, PLUGS, SOQUETES, RECEPTÁCULOS, CONECTORES E COMUTADORES",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85.389.090,8538909,"SUPORTE P/ INTERRUPTOR LUZ, MODULO CEGO P/ INTERRUPTOR LUZ E PLACA P/ INTERRUPTOR LUZ",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,8544,8544,"FIOS, CABOS (INCLUSIVE COAXIAIS) E OUTROS CONDUTORES, ISOLADOS PARA USO ELÉTRICO; CABOS DE FIBRA ÓTICA; FIOS E CABOS PARA TELEFONE E REDES DE DADOS",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,90010329,90010329,FECHADURA ELETRICA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,90.191.000,9019100,BANHEIRAS C/ HIDROMASSAGEM,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,76051110,76051110,FIOS DE ALUMINIO 7MM,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,76051190,76051190,FIOS DE ALUMINIO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,76051910,76051910,OUTROS FIOS DE ALUMINIO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,76051990,76051990,OUTROS FIOS DE ALUMINIO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,76141010,76141010,CORDAS/ C ABOS DE ALUMINIO C/ ALMA DE AÇO PARA E LET,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,76141090,76141090,TRANCAS DE ALUMINIO C/ ALMA DE AÇO P/ ELET,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,76149010,76149010,OUTROS CABOS DE ALUMINIO ELET,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,76149090,76149090,OUTROS CABOS DE ALUMINIO ELET,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85024010,85024010,"CONVERSORES ROTATIVO ELETRICOS, DE FREQUENCIA",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85024090,85024090,OUTROS CONVERSORES ROTATIVOS ELÉTRICOS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85041000,85041000,REATORES PARA LAMPADAS TUBOS DE DESCARGAS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85042100,85042100,"TRANSFORMADOR DE DIELETRICO LIQUIDO , POT",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85042200,85042200,"TRANSFORMADOR DE DIELETRICO LIQUIDO , 650",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85042300,85042300,"TRANSFORMADOR DE DIELETRICO LIQUIDO , POT >10000 KVA",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043111,85043111,TRANSFORMADOR ELETR POT,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043119,85043119,OUTROS TRANSFORMADOR ELETR POT,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043191,85043191,"TRANSFORMADOR ELETR POT 18 KV , ETC",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043192,85043192,TRANSFORMADOR ELETR POT,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043199,85043199,OUTROS TRANSFORMADORES ELETR POT,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043211,85043211,TRANSFORMADOR ELETR 1 KVA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043219,85043219,OUTROS TRANSFORMADORES ELETR POT 1 KVA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043221,85043221,TRANSFORMADOR ELETR 3 KVA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043229,85043229,OUTROS TRANSFORMADORES ELETR 3 KVA POT 16 KVA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043300,85043300,TRANSFORMADOR ELETR 16 KVA POT 500 KVA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043400,85043400,TRANSF ELETR POT 500 KVA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85351000,85351000,FUSIVEIS CORTA CIRCUITO DE FUSIVEIS P/ TENSÃO 1000 VOLTS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85352100,85352100,"DISJUNTORES P/ T ENSÃO SUP 1 KV E INFERIOR A 72,5 KV",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85352900,85352900,"OUTS DISJUNTORES P/ TENSÃO IGUAL OU SUPERIOR A 72,5 KV",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85353011,85353011,"SECCIONADORES INTERRUPT 1 KV CORRENTE 1600 A , NÀO AUTOM",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85353012,85353012,"SECCIONADORES INTERRUPT 1 KV CORRENTE 1600 A , AUTOM",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85353019,85353019,"OUTS SECCIONADORES INTERRUPTORES T 1 KV , CORRENTE 1600 A",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85353021,85353021,"SECCIONADORES INTERR T 1 KV CORRENTE 1600 A , NÃO AUT",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85353022,85353022,"SECCIONADORES INTERR T 1 KV CORRENTE 1600 A , AUT",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85353029,85353029,"OUTS SECCIONADORES INTERRUPTORES T 1 KV , CORRENTE 1600 A",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85354010,85354010,PARA RAIOS P/P ROT LINHAS TRANSMISS ELETRICIDADE T MAIOR 1 KV,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85354090,85354090,LIMITADORES DE TENSÃO ELIMINADORES DE ONDA ELETR T MAIOR 1 KV,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85359000,85359000,OUTS APARS P/INTERRUPÇÃO DE CIRCUITOS ELETR T MAIOR 1 K V,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85361000,85361000,FUSIVEIS E CORTA CIRCUITOS DE FUSIVEIS P/ TENSÃO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85362000,85362000,DISJUNTORES P/ TENSÃO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85364100,85364100,RELES P/ TENSÃO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85364900,85364900,OUTROS RELES 60 VOLTS A,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85365090,85365090,"OUTS INTERRUPTORES, E TC DE CIRCUITOS ELETR P/ TENSÃO",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85366910,85366910,"TOMADA POLARIZADA E TOMADA BLINDADA , P/ TENSÃO",,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85366990,85366990,OUTROS TOMADAS DE CORRENTE P/ TENSÃO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85369010,85369010,CONECTORES P/ CABOS PLANOS DE CONDUTOR PARARELO T,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85369020,85369020,TOMADAS DE CONTATO DESLIZANTE EM CONDUTOR AEREO T,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85371090,85371090,OUTS QUADROS E TC C/ APARS INTERR CIRCUITO ELETR,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85372000,85372000,QUADROS ETC C/ APARS INTERRUP CIRCUITO ELETR T >1KV,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85381000,85381000,QUADROS PAINEIS ETC S/APARS INTERRUP CIRCUITO ELETR,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85434000,85434000,ELETRIFICADORES DE CERCAS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85441100,85441100,FIOS DE COBRE P/ BOBINAR ISOLADOS P/ USO ELETR,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85441910,85441910,FIOS DE ALUMINIO P/ BOBINAR ISOLADOS P/ USO ELETR,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85441990,85441990,OUTROS FIOS P/ BOBINAR ISOLADOS P/ USO E LETR,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85461000,85461000,ISOLADORES DE VIDRO P/ USP ELÉTRICO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85462000,85462000,ISOLADORES DE CERAMICA P/ USO ELÉTRICOS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85469000,85469000,ISOLADORES DE OUTS MATERIAIS P/ USO ELETRICO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85471000,85471000,PEÇAS ISOLANTES DSE CERAMICA P/ MAQS APARS E INSTAL ELETR,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85472000,85472000,PEÇAS ISOLANTES DE PLASTICOS P/ MAQS APARS E INSTAL ELETR,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85479000,85479000,OUTS PEÇAS TUBOS ISOLANTES P/ MAQS APARS E INSTAL ELETR,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85365090,85365090,CHAVE SECCIONADORA BLINDADA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73089090,73089090,OUTROS,,10.048.00;10.050.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73262000,73262000,ALÇAS / LAÇOS / EMENDAS SECCIONADORAS,,10.062.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85479000,85479000,ISOLADOR PARALELO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85353011,85353011,INTERRUPTORES AS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85353012,85353012,CHAVE FUSIVEIS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,76090000,76090000,CAIXA S/ ROSCA / TAMPA / REDUÇÃO,,10.070.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,7616909999,76169099;99,CAIXA,,10.073.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,7409290000,74092900;00,CAIXA BLINDADA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,38109000,38109000,PO DE SOLDA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85351000,85351000,ELO FUSÍVEL,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85363000,85363000,PARA RAIO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,90303100,90303100,MULTIMETRO DIGITAL,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,90308940,90308940,MULTIMETRO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,90303990,90303990,TESTE RESISTENCIA TERRA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85359000,85359000,AMPACT,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,76141010,76141010,CABO DE ALUMÍNIO C/ ALMA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,76149010,76149010,CABO DE ALUMÍNIO S/ ALMA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73063000,73063000,ELETRODUTO FERRO ZINCADO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,73071920,73071920,LUVA FERRO ZINCADA E CURVAS,,10.046.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,6810910400,68109104;00,POSTE CONCRETO DUPLO T E CIRCULAR,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85362000,85362000,DISJUNTOR,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,76169900,76169900,ESCADA RESIDENCIAL,,10.073.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,94054010,94054010,LUMINÁRIAS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043300,85043300,CHAVE COMPENSADORA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,91070090,91070090,HORIMETRO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,39173229,39173229,DUTO FLEX - MANGUEIRAS,,10.006.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,39173300,39173300,DUTO FLEX,,10.006.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,39174010,39174010,DUTO FLEX,,10.006.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,39174090,39174090,DUTO FLEX,,10.006.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,6903100101,69031001;01,MOLDE,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,8203200100,82032001;00,ALICATE Z200,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,3610900101,36109001;01,CARTUCHO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043111,85043111,TRANSFORMADORES DE CORRENTE,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,90303929,90303929,VOLTÍMETRO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,90308930,90308930,VOLTIMETRO OUTROS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,90308940,90308940,VOLTIMETRO OUTROS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,9033000,9033000,VOLTIMETRO OUTROS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85365090,85365090,VOLTIMETRO OUTROS,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,39269090,39269090,TSO ABRAÇADEIRA,,10.020.00,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,34031900,34031900,FOS PDO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85389090,85389090,BASE NEOZED / TAMPA / ANEL / PARAFUSO/ TAMPA/BOBINA/ANEL,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85389010,85389010,QUADRO 1 TAB,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85364900,85364900,CONTATOR / RELE FALTA DE FASE / RELE TEMPO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043111,85043111,TRANSF. CORRENTE,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,90303929,90303929,AMPERÍMETRO / ESCADA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,90308930,90308930,FREQUENCÍMETRO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85361000,85361000,FUSÍVEL NEOZED / DIAZED,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85389018,85389018,QUADRO STAR,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85365010,85365010,BOTÃO COMANDO,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85365020,85365020,FRONTAL / ELEMENTO CENT. E SOQUETE SECC FUZ. 1,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85371090,85371090,CHAVE PARTIDA,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85362000,85362000,BOTÃO COMANDO / DISJUNTOR,,,,,industrial_ou_importador
+SP,PE,Prot. ICMS 96/08,,85043111,85043111,TRANSF. COM.,,,,,industrial_ou_importador
+SP,CE,Prot. ICMS 17/08,cláusula 1ª,2309,2309,"rações tipo ""pet"" para animais domésticos",,22.001.00,,,industrial_ou_importador
+SP,MT,Prot. ICMS 9/08,cláusula 1ª,2309,2309,"rações tipo ""pet"" para animais domésticos",,22.001.00,2009-02-01,,qualquer
 SP,MG,Prot. ICMS 31/09,1,7321.11.00 7321.81.00 7321.90.00,73211100;73218100;73219000,Fogões de cozinha de uso doméstico e suas partes,,21.001.00,,,qualquer
 SP,MG,Prot. ICMS 31/09,16,8443.31,844331,"Máquinas que executem pelo menos duas das seguintes funções: impressão, cópia ou transmissão de telecópia (fax), capazes de ser conectadas a uma máquina automática para processamento de dados ou a uma rede",,21.016.00,,,qualquer
 SP,MG,Prot. ICMS 31/09,17,8443.32,844332,"Outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si, capazes de ser conectados a uma máquina automática para processamento de dados ou a uma rede",,21.017.00,,,qualquer
@@ -1329,6 +1920,76 @@ SP,MG,Prot. ICMS 31/09,92,9405,9405,"Aparelhos de iluminação (incluídos os pr
 SP,MG,Prot. ICMS 31/09,93,9405.10 9405.9,940510;94059,"Lustres e outros aparelhos elétricos de iluminação, próprios para serem suspensos ou fixados no teto ou na parede, exceto os dos tipos utilizados na iluminação pública, e suas partes",,21.122.00;21.123.00;21.124.00;21.125.00,,,qualquer
 SP,MG,Prot. ICMS 31/09,94,9405.2 9405.9,94052;94059,"Abajures de cabeceira, de escritório e lampadários de interior, elétricos e suas partes",,21.122.00;21.123.00;21.124.00;21.125.00,,,qualquer
 SP,MG,Prot. ICMS 31/09,95,9405.4 9405.9,94054;94059,"Outras luminárias e aparelhos de iluminação, elétricos, e suas partes",,21.122.00;21.123.00;21.124.00;21.125.00,,,qualquer
+SP,BA,Prot. ICMS 108/09,,9503.00,950300,"Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo.",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2828.90.11 2828.90.19 3206.41.00 3402.20.00 3808.94.19,28289011;28289019;32064100;34022000;38089419,"Água sanitária, branqueador ou alvejante",,11.001.00;11.002.00;11.003.00;11.007.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3307.41.00 3307.49.00 3307.90.00 3808.94.19,33074100;33074900;33079000;38089419,Odorizantes / desodorizantes de ambiente e superfície,,11.001.00;11.002.00;11.003.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3401.19.00,34011900,"sabões em barras, pedaços ou figuras moldados",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3401.20.90 3402.20.00,34012090;34022000,"sabões ou detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes",,11.002.00;11.003.00;11.007.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3402.20.00,34022000,detergentes líquidos,,11.007.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3402,3402,"outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto as da posição 34.01. da classificação NCM.",,11.001.00;11.004.00;11.005.00;11.006.00;11.007.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3405.10.00,34051000,"Pomadas, cremes e preparações semelhantes, para calçados ou para couros.",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3405.40.00,34054000,"Pastas, pós, saponéceos e outras preparações para arear",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3505.10.00 3506.91.20 3905.12.00,35051000;35069120;39051200,Facilitadores e goma para passar roupa,,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3808.50.10 3808.91 3808.92.1 3808.99,38085010;380891;3808921;380899,"Inseticidas, rodenticidas, fungicidas, raticidas, repelentes e outros produtos semelhantes, apresentados em formas ou embalagens exclusivamente para uso domissanitário direto",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3808.94,380894,Desinfetantes apresentados em quaisquer formas ou embalagens,,11.001.00;11.002.00;11.003.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3809.91.90,38099190,Amaciante/Suavizante,,11.008.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3924.10.00 3924.90.00 6805.30.10 6805.30.90,39241000;39249000;68053010;68053090,Esponjas para limpeza,,11.009.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2207.10.00 2207.20.10,22071000;22072010,Álcool etílico para limpeza,,11.010.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2710.11.90,27101190,Óleo para conservação e limpeza de móveis e outros artigos de madeira,,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2801.10.00 2828.10.00 2933.69.11 2933.69.19 3808.94,28011000;28281000;29336911;29336919;380894,"Cloro estabilizado , ácido tricoloro, isocianúrico todos na forma líquida, em pó, granulado, pastilhas ou em tabletes e demais desinfetantes para uso em piscinas; flutuador 3x1 ou 4x1",,11.001.00;11.002.00;11.003.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2803.00.90,28030090,Carbonato de sódio 99%,,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2806.10.20 2806.20.00,28061020;28062000,"Cloreto de hidrogênio (ácido clorídrico), ácido clorossufúlrico, em solução aquosa",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,28.15,2815,Limpador abrasivo e/ou soda cáustica em forma ou embalagem para uso direto,,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2827.20.90,28272090,Desumidificador de ambiente,,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2827.32.00 2827.49.21 2833.22.00 2924.1,28273200;28274921;28332200;29241,"Floculantes clarificantes, decantadores à base de cloretos, oxicloretos, hidrocloretos; sulfatos de alumínio e outros sais de alumínio; todos na forma líquida, granulada, em pó, pastilhas, tabletes, todos utilizados em piscinas",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2832.20.00 2901.10.00,28322000;29011000,Tira-manchas e produtos para pré-lavagem de roupas,,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2836.20.10 2836.30.00 2836.50.00,28362010;28363000;28365000,"Barrilha carbonatos de sódio, carbonato de cálcio, hidrogeno carbonato de sódio ou bicarbonato de sódio, todos utilizados em piscinas",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2902.90.20,29029020,Naftalina,,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2917.11.10,29171110,Antiferrugem,,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2923.90.90,29239090,Clarificante,,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2931.00.39,29310039,Controlador de metais,,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2933.69.19,29336919,Flutuador 4x1,,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3402.90.39,34029039,Limpa-bordas,,11.007.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,34.03,3403,"Preparações lubrificantes e preparações dos tipos utilizados para lubrificar e amaciar matérias têxteis, para untar couros, peleteria e outras matérias",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,38.02,3802,Neutralizador/eliminador de odor,,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2815.30.00 2842.10.90 2922.13 2923.90.90 3808.92 3808.93 3808.94 3808.99,28153000;28421090;292213;29239090;380892;380893;380894;380899,"Algicidas, removedores de gorduras e oleosidade, à base de sais, peróxido-sulfato de sódio ou potássio, todos utilizados em piscinas",,11.001.00;11.002.00;11.003.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3822.00.90,38220090,"Kit teste pH/cloro, fita-teste",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3824.90.49,38249049,Produtos para limpeza pesada,,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,2806.10.20 2807.00.10 2809.20.1 3824.90.79,28061020;28070010;2809201;38249079,"Redutor de pH: produtos em solução aquosa ou não, de ácidos clorídricos, sulfúrico fosfórico, e outros redutores de pH da subposição 3824.90.79, todos utilizados em piscinas",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3923.2,39232,Sacos de lixo de conteúdo igual ou inferior a 100 litros,,11.012.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,6307.10.00,63071000,"Rodilhas, esfregões, panos de prato ou de cozinha, flanelas e artefatos de limpeza semelhantes",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,7323.10.00,73231000,esponjas e palhas de lã de aço ou ferro para limpeza doméstica,,11.011.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,8424.89 8516.79.90,842489;85167990,"Aparelhos mecânicos ou elétricos odorizantes, desinfetantes e afins",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,9603.90.00,96039000,"Vassouras, rodos, cabos e afins",,,,,qualquer
+SP,BA,Prot. ICMS 106/09,,9603.10.00,96031000,"Vassouras e escovas, constituídas por pequenos ramos ou outras matérias vegetais reunidas em feixes, com ou sem cabo",,,,,qualquer
+SP,RS,Prot. ICMS 97/09,,9503.00,950300,"Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo",,,,,qualquer
+SP,RS,Prot. ICMS 90/09,1,92.01,9201,"Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado",,,,,qualquer
+SP,RS,Prot. ICMS 90/09,2,92.02,9202,"Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas)",,,,,qualquer
+SP,RS,Prot. ICMS 90/09,3,92.05,9205,"Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles)",,,,,qualquer
+SP,RS,Prot. ICMS 90/09,4,9206.00.00,92060000,"Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás)",,,,,qualquer
+SP,RS,Prot. ICMS 90/09,5,92.07,9207,"Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões)",,,,,qualquer
+SP,RS,Prot. ICMS 90/09,6,92.09,9209,"Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos.",,,,,qualquer
+SP,RS,Prot. ICMS 85/09,1,9404.10.00,94041000,"Suportes para camas (somiês), inclusive ""Box""",,28.061.00,,,qualquer
+SP,RS,Prot. ICMS 85/09,2,9404.2,94042,Colchões,,28.061.00,,,qualquer
+SP,RS,Prot. ICMS 85/09,3,9404.90.00,94049000,"Travesseiros epillow""",,28.061.00,,,qualquer
+SP,MG,Prot. ICMS 38/09,1,92.01,9201,"Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado",,,,,qualquer
+SP,MG,Prot. ICMS 38/09,2,92.02,9202,"Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas)",,,,,qualquer
+SP,MG,Prot. ICMS 38/09,3,92.05,9205,"Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles)",,,,,qualquer
+SP,MG,Prot. ICMS 38/09,4,9206.00.00,92060000,"Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás)",,,,,qualquer
+SP,MG,Prot. ICMS 38/09,5,92.07,9207,"Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões)",,,,,qualquer
+SP,MG,Prot. ICMS 38/09,6,92.09,9209,"Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos.",,,,,qualquer
+SP,MG,Prot. ICMS 35/09,,9503.00,950300,"Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo",,,,,qualquer
+SP,MG,Prot. ICMS 30/09,1,9404.10.00,94041000,Suportes elásticos para cama,,28.061.00,,,qualquer
+SP,MG,Prot. ICMS 30/09,2,9404.2,94042,"Colchões, inclusive box",,28.061.00,,,qualquer
+SP,MG,Prot. ICMS 30/09,3,9404.90.00,94049000,Travesseiros e pillow,,28.061.00,,,qualquer
+SP,PR,Prot. ICMS 3/09,1,9404.10.00,94041000,Suportes elásticos para cama,,28.061.00,,,qualquer
+SP,PR,Prot. ICMS 3/09,2,9404.2,94042,"Colchões, inclusive box",,28.061.00,,,qualquer
+SP,PR,Prot. ICMS 3/09,3,9404.90.00,94049000,Travesseiros e pillow,,28.061.00,,,qualquer
+SP,PE,Prot. ICMS 135/10,1,9404.10.00,94041000,"Suportes para cama (somiês), inclusive “Box”",106.06,28.061.00,,,qualquer
+SP,PE,Prot. ICMS 135/10,2,9404.2,94042,Colchões,83.2,28.061.00,,,qualquer
+SP,PE,Prot. ICMS 135/10,3,9404.90.00,94049000,Travesseiros e pillow,79.26,28.061.00,,,qualquer
+SP,PE,Prot. ICMS 134/10,1,9503.00,950300,"Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos, bonecos, outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e quebra-cabeças (“puzzles”) de qualquer tipo.",75.89,,,,qualquer
+SP,RS,Prot. ICMS 58/10,42,4802.56,480256,"Papel cortado tipos A4, ofício I e II, carta e “cut size”",24.84,19.010.00;19.031.00,,,qualquer
 SP,AP,Prot. ICMS 57/11,1.0,7321.11.00 7321.81.00 7321.90.00,73211100;73218100;73219000,Fogões de cozinha de uso doméstico e suas partes,,21.001.00,,,qualquer
 SP,AP,Prot. ICMS 57/11,12.0,8421.19.90,84211990,Outras secadoras de roupas e centrífugas de uso doméstico,,21.012.00,,,qualquer
 SP,AP,Prot. ICMS 57/11,13.0,8418.69.31,84186931,Bebedouros refrigerados para água,,21.013.00,,,qualquer
@@ -1551,6 +2212,23 @@ SP,GO,Prot. ICMS 83/11,31,94.05,9405,"Aparelhos de iluminação (incluídos os p
 SP,GO,Prot. ICMS 83/11,32,9405.10 9405.9,940510;94059,"Lustres e outros aparelhos elétricos de iluminação, próprios para serem suspensos ou fixados no teto ou na parede, exceto os dos tipos utilizados na iluminação pública, e suas partes",35,,,"GO tirou o segmento (material elétrico) da ST pelo Decreto 9.108 desde 2018-03-01; o protocolo segue no Confaz, mas o remetente não retém para GO",industrial_ou_importador
 SP,GO,Prot. ICMS 83/11,33,9405.20.00 9405.9,94052000;94059,"Abajures de cabeceira, de escritório e lampadários de interior, elétricos e suas partes",39,,,"GO tirou o segmento (material elétrico) da ST pelo Decreto 9.108 desde 2018-03-01; o protocolo segue no Confaz, mas o remetente não retém para GO",industrial_ou_importador
 SP,GO,Prot. ICMS 83/11,34,9405.40 9405.9,940540;94059,Outros aparelhos elétricos de iluminação e suas partes,32,,,"GO tirou o segmento (material elétrico) da ST pelo Decreto 9.108 desde 2018-03-01; o protocolo segue no Confaz, mas o remetente não retém para GO",industrial_ou_importador
+SP,RS,Prot. ICMS 120/11,,8715.00.00,87150000,"Carrinhos e veículos semelhantes para transporte de bebês ou crianças, e suas partes",,,,,qualquer
+SP,RS,Prot. ICMS 120/11,,9401.80.00 9401.71.00 9401.90.90,94018000;94017100;94019090,"Cadeiras, assentos e similares para transporte e/ou alimentação de crianças; dispositivos para retenção de crianças; bebê conforto",,28.061.00,,,qualquer
+SP,RS,Prot. ICMS 120/11,,7326.90.90,73269090,Suporte para banheiras,,10.062.00,,,qualquer
+SP,RS,Prot. ICMS 120/11,,9403.20.00,94032000,Berço desmontável; Cercado para crianças,,28.061.00,,,qualquer
+SP,RS,Prot. ICMS 120/11,,8302.49.00,83024900,Artefatopróprio para unir dois carrinhos de bebê,,,,,qualquer
+SP,RS,Prot. ICMS 120/11,,9403.70.00,94037000,Mesa plásticapara uso de crianças,,28.061.00,,,qualquer
+SP,RS,Prot. ICMS 120/11,,9503.00.10,95030010,Andador,,,,,qualquer
+SP,RS,Prot. ICMS 120/11,,3922.90.00,39229000,Assento para banheira infantil,,10.013.00,,,qualquer
+SP,AP,Prot. ICMS 56/11,1,9404.10.00,94041000,"Suportes para camas (somiês), inclusive “Box”",,28.061.00,,,qualquer
+SP,AP,Prot. ICMS 56/11,2,9404.2,94042,Colchões,,28.061.00,,,qualquer
+SP,AP,Prot. ICMS 56/11,3,9404.90.00,94049000,Travesseiros e pillow,,28.061.00,,,qualquer
+SP,ES,Prot. ICMS 49/11,1,9404.10.00,94041000,Suportes elásticos para cama,143.06,28.061.00,,,qualquer
+SP,ES,Prot. ICMS 49/11,2,9404.2,94042,"Colchões, inclusive box",76.87,28.061.00,,,qualquer
+SP,ES,Prot. ICMS 49/11,3,9404.90.00,94049000,Travesseiros e pillow,83.54,28.061.00,,,qualquer
+SP,BA,Prot. ICMS 26/11,1,9404.10.00,94041000,"Suportes para cama (somiês), inclusive “Box”",,28.061.00,,,qualquer
+SP,BA,Prot. ICMS 26/11,2,9404.2,94042,Colchões,,28.061.00,,,qualquer
+SP,BA,Prot. ICMS 26/11,3,9404.90.00,94049000,Travesseiros e pillow,,28.061.00,,,qualquer
 SP,DF,Prot. ICMS 217/12,1,1704.90.10,17049010,"Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, excluídos os ovos de páscoa de chocolate",,17.001.00;17.001.01;17.005.00,,,qualquer
 SP,DF,Prot. ICMS 217/12,2,1806.31.10 1806.31.20,18063110;18063120,"Chocolates contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg",,17.002.00;17.002.01;17.002.02;17.002.03;17.043.00,,,qualquer
 SP,DF,Prot. ICMS 217/12,3,1806.32.10 1806.32.20,18063210;18063220,"Chocolate em barras, tabletes ou blocos ou no estado líquido, em pasta, em pó, grânulos ou formas semelhantes, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg",,17.003.00;17.003.01;17.043.00,,,qualquer
@@ -1606,6 +2284,22 @@ SP,DF,Prot. ICMS 217/12,71,1602,1602,"Outras preparações e conservas de carne,
 SP,DF,Prot. ICMS 217/12,72,1604,1604,Preparações e conservas de peixes; caviar e seus sucedâneos preparados a partir de ovas de peixe; exceto sardinha em conserva; exceto os descritos nos CEST 17.080.01 e 17.081.00,,17.080.00;17.080.01;17.081.00,,,qualquer
 SP,DF,Prot. ICMS 217/12,73,1604,1604,Sardinha em conserva,,17.080.00;17.080.01;17.081.00,,,qualquer
 SP,DF,Prot. ICMS 217/12,74,1605,1605,"Crustáceos, moluscos e outros invertebrados aquáticos, preparados ou em conservas",,17.082.00,,,qualquer
+SP,SC,Prot. ICMS 111/12,1,9404.10.00,94041000,Suportes elásticos para cama,,28.061.00,,,qualquer
+SP,SC,Prot. ICMS 111/12,2,9404.2,94042,"Colchões, inclusive Box",,28.061.00,,,qualquer
+SP,SC,Prot. ICMS 111/12,3,9404.90.00,94049000,Travesseiros e pillow,,28.061.00,,,qualquer
+SP,SC,Prot. ICMS 110/12,,9503.00,950300,"Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo",,,,,qualquer
+SP,SE,Prot. ICMS 40/12,,9503.00,950300,"Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo",,,,,qualquer
+SP,SE,Prot. ICMS 36/12,1,9404.10.00,94041000,Suportes elásticos para cama,,28.061.00,,,qualquer
+SP,SE,Prot. ICMS 36/12,2,9404.2,94042,"Colchões, inclusive box",,28.061.00,,,qualquer
+SP,SE,Prot. ICMS 36/12,3,9404.90.00,94049000,Travesseiros e pillow,,28.061.00,,,qualquer
+SP,RS,Prot. ICMS 3/12,,8715.00.00,87150000,"Carrinhos e veículos semelhantes para transporte de bebês ou crianças, e suas partes",,,,,qualquer
+SP,RS,Prot. ICMS 3/12,,9401.80.00 9401.71.00 9401.90.90,94018000;94017100;94019090,"Cadeiras, assentos e similares para transporte e/ou alimentação de crianças; dispositivos para retenção de crianças; bebê conforto",,28.061.00,,,qualquer
+SP,RS,Prot. ICMS 3/12,,7326.90.90,73269090,Suporte para banheiras,,10.062.00,,,qualquer
+SP,RS,Prot. ICMS 3/12,,9403.20.00,94032000,Berço desmontável; Cercado para crianças,,28.061.00,,,qualquer
+SP,RS,Prot. ICMS 3/12,,8302.49.00,83024900,Artefato próprio para unir dois carrinhos de bebê,,,,,qualquer
+SP,RS,Prot. ICMS 3/12,,9403.70.00,94037000,Mesa plástica para uso de crianças,,28.061.00,,,qualquer
+SP,RS,Prot. ICMS 3/12,,9503.00.10,95030010,Andador,,,,,qualquer
+SP,RS,Prot. ICMS 3/12,,3922.90.00,39229000,Assento para banheira infantil,,10.013.00,,,qualquer
 SP,RJ,Prot. ICMS 45/13,1.1,1704.90.10,17049010,"Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, excluídos os ovos de páscoa de chocolate.",38.89,17.001.00;17.001.01;17.005.00,2022-09-01,,qualquer
 SP,RJ,Prot. ICMS 45/13,1.2,1806.31.10 1806.31.20,18063110;18063120,"Chocolates contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg",40.29,17.002.00;17.002.01;17.002.02;17.002.03;17.043.00,,,qualquer
 SP,RJ,Prot. ICMS 45/13,1.3,1806.32.10 1806.32.20,18063210;18063220,"Chocolate em barras, tabletes ou blocos ou no estado líquido, em pasta, em pó, grânulos ou formas semelhantes, em recipientes ou embalagens imediatas de conteúdo igual ou inferior a 2 kg",,17.003.00;17.003.01;17.043.00,,,qualquer
@@ -1701,6 +2395,8 @@ SP,MT,Prot. ICMS 175/13,9.1,1601.00.00,16010000,"Enchidos (embutidos) e produtos
 SP,MT,Prot. ICMS 175/13,9.2,16.02,1602,"Outras preparações e conservas de carne, miudezas ou de sangue",,17.079.00;17.079.01;17.079.02;17.079.03;17.079.04;17.079.05;17.079.06;17.079.07;17.079.08,,,qualquer
 SP,MT,Prot. ICMS 175/13,9.3,16.04,1604,Preparações e conservas de peixes; caviar e seus sucedâneos preparados a partir de ovas de peixe,,17.080.00;17.080.01;17.081.00,,,qualquer
 SP,MT,Prot. ICMS 175/13,9.4,16.05,1605,"Crustáceos, moluscos e outros invertebrados aquáticos, preparados ou em conservas",,17.082.00,,,qualquer
+SP,RJ,Prot. ICMS 133/13,1,9503.00,950300,"Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas, carrinhos para bonecos, bonecos, outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e quebra-cabeças (“puzzles”) de qualquer tipo.",,,,,qualquer
+SP,PR,Prot. ICMS 107/13,,9503.00,950300,"Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo",,,,,qualquer
 SP,AL,Prot. ICMS 14/16,1.0,1704.90.10,17049010,"Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, excluídos os ovos de páscoa de chocolate.",,17.001.00;17.001.01;17.005.00,,,qualquer
 SP,AL,Prot. ICMS 14/16,2.0,1806.31.10 1806.31.20,18063110;18063120,"Chocolates contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg.",,17.002.00;17.002.01;17.002.02;17.002.03;17.043.00,,,qualquer
 SP,AL,Prot. ICMS 14/16,3.0,1806.32.10 1806.32.20,18063210;18063220,"Chocolate em barras, tabletes ou blocos ou no estado líquido, em pasta, em pó, grânulos ou formas semelhantes, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg.",,17.003.00;17.003.01;17.043.00,,,qualquer

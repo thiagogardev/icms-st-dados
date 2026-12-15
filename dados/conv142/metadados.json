@@ -1,14 +1,25 @@
 {
   "fonte": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2018/CV142_18",
-  "obtido_em": "2026-11-08T13:41:01+00:00",
+  "obtido_em": "2026-12-15T11:14:06+00:00",
   "sha256_pagina": "ae6540b124d1be3653d8ec46ce98be0de93c07d8cd457f1107d0cafe90f0d23a",
-  "data_referencia_situacao": "2026-11-08",
-  "redacoes": 1220,
+  "data_referencia_situacao": "2026-12-15",
+  "atos_nao_consolidados": [
+    {
+      "ato": "Conv. ICMS 166/26",
+      "alvo": "Conv. ICMS 142/18 Anexo XIV",
+      "operacao": "nova_redacao_anexo",
+      "efeitos_desde": "2027-01-01",
+      "itens_novos": 18,
+      "situacao": "aplicado"
+    }
+  ],
+  "redacoes": 1238,
   "por_situacao": {
     "vigente": 1043,
     "anterior": 136,
     "revogada": 12,
-    "sem_efeitos": 29
+    "sem_efeitos": 29,
+    "futura": 18
   },
   "cests_vigentes": 1043,
   "segmentos": 25,

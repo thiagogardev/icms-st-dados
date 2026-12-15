@@ -37,6 +37,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from conv142 import USER_AGENT, Nota, chave_item, datas, itens_citados, texto  # noqa: E402
+import atos_nao_consolidados  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 BASE_URL = "https://www.confaz.fazenda.gov.br/legislacao/protocolos/"
@@ -775,6 +776,13 @@ def gravar(resultados: dict, destino: Path, meta: dict, conv: list[dict]) -> dic
     return meta
 
 
+def texto_do_conteudo(pagina: str) -> str:
+    """Texto só do #content (sem o menu lateral, que lista protocolos recentes)."""
+    from lxml import html
+    c = html.fromstring(pagina).xpath("//*[@id='content']")
+    return re.sub(r"\s+", " ", c[0].text_content()) if c else ""
+
+
 def baixar(pagina: str) -> bytes:
     import httpx
     r = httpx.get(BASE_URL + pagina, headers={"User-Agent": USER_AGENT}, timeout=90, follow_redirects=True)
@@ -789,7 +797,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--saida", type=Path, default=RAIZ / "dados" / "protocolos")
     a = ap.parse_args(argv)
 
-    resultados, fontes = {}, []
+    resultados, fontes, textos = {}, [], {}
     for p in PROTOCOLOS:
         nome = p["pagina"].split("/")[1]
         if a.html_dir:
@@ -798,12 +806,15 @@ def main(argv: list[str] | None = None) -> int:
             bruto = baixar(p["pagina"])
             time.sleep(1)
         resultados[p["protocolo"]] = ler_protocolo(bruto.decode("utf-8", "ignore"), p["protocolo"], a.ref)
+        textos[p["protocolo"]] = texto_do_conteudo(bruto.decode("utf-8", "ignore"))
         fontes.append({"protocolo": f"Prot. ICMS {p['protocolo']}", "url": BASE_URL + p["pagina"],
                        "sha256": hashlib.sha256(bruto).hexdigest()})
     meta = {"fonte": "Confaz, textos consolidados dos protocolos ICMS", "fontes": fontes,
             "obtido_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "data_referencia": a.ref.isoformat(),
             "escopo": "todos os protocolos ICMS de ST vigentes no Confaz (catálogo) mais os revogados já lidos; matriz SP -> destino e matriz origem -> destino de todos os signatários"}
+    # Atos publicados que o Confaz ainda não levou ao texto consolidado (dados/atos_nao_consolidados.csv).
+    meta["atos_nao_consolidados"] = atos_nao_consolidados.aplicar_protocolos(resultados, PROTOCOLOS, textos, a.ref)
     meta = gravar(resultados, a.saida, meta, carregar_conv142())
     print(json.dumps(meta["contagens"], ensure_ascii=False))
     return 0

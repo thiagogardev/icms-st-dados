@@ -97,9 +97,19 @@
       "sha256": "00d588dc2ca1ea54b7398adfee6a6f42b6b34aa355e0ebf2aeb958608b3dc0e1"
     },
     {
+      "protocolo": "Prot. ICMS 36/04",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2004/pt036_04",
+      "sha256": "b7c20c656b4f1d661df6a7389a59bbb7a51727c5bc32474a6bcc1ad57f938085"
+    },
+    {
       "protocolo": "Prot. ICMS 20/05",
       "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2005/pt020_05",
       "sha256": "252b8f0ec08ad8ae77f42df8f3959e7ef51c6fa16e9df7a76f5c31b646f85422"
+    },
+    {
+      "protocolo": "Prot. ICMS 24/05",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2005/pt024_05",
+      "sha256": "ba546b6b8e13e3a0813c088348b34353318f9ab620313114f667ce0e41e16f49"
     },
     {
       "protocolo": "Prot. ICMS 13/06",
@@ -122,9 +132,59 @@
       "sha256": "59be1e7f3d3efc8bade3f16de2fd3de8bb632b8e5bb6dee23d4a6cb3bda0c26a"
     },
     {
+      "protocolo": "Prot. ICMS 99/07",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt099_07",
+      "sha256": "f4bee65860232f7f8427a5c0816f6bdc84c07b301a92b1245cd09763edfd7256"
+    },
+    {
+      "protocolo": "Prot. ICMS 89/07",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt089_07",
+      "sha256": "f13bffa0aca6fd108b6f18fc6dd571891ae409eb8095d2d5bbdd561d9fce8618"
+    },
+    {
+      "protocolo": "Prot. ICMS 69/07",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt069_07",
+      "sha256": "c050543b8e613d0757d663ddda1524a8062b9fc9d4c93a9d29b5bd890898189d"
+    },
+    {
+      "protocolo": "Prot. ICMS 68/07",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt068_07",
+      "sha256": "7161e650d5b839c26d0351800428744f7a1ca98975954c5f59f49878c9c4c8fa"
+    },
+    {
+      "protocolo": "Prot. ICMS 15/07",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt015_07",
+      "sha256": "40b8129c0a873bcafd06bf7103641708b466822b18c0916a363a94a89aa71e12"
+    },
+    {
+      "protocolo": "Prot. ICMS 13/07",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt013_07",
+      "sha256": "3b2ba5f900db2cce9f5ab4a8612c524e33fc6139dbef4be7ddd5e423ca9e81ac"
+    },
+    {
       "protocolo": "Prot. ICMS 8/08",
       "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt008_08",
       "sha256": "b617b938d62b1c1410da590bd347108d0bdf5761abc5b22c0fd65ca77af670cb"
+    },
+    {
+      "protocolo": "Prot. ICMS 98/08",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt098_08",
+      "sha256": "3791264b14e6d7ad5d2b032b20a793b802949cc50397481993b3272d6b2b7e61"
+    },
+    {
+      "protocolo": "Prot. ICMS 96/08",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt096_08",
+      "sha256": "acfa1924e5cc9467c7403b60256176bdcc9fcd1bc265ae7807346eac65a24500"
+    },
+    {
+      "protocolo": "Prot. ICMS 17/08",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt017_08",
+      "sha256": "f4c611f8993e4894ff7a9be5f39b14a71a48ede95157fbe4ac99729e2cb80c2d"
+    },
+    {
+      "protocolo": "Prot. ICMS 9/08",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt009_08",
+      "sha256": "f9129f3344234343e2be288c10dba740497ed28ee4528dff7e61fc493ff4d2b6"
     },
     {
       "protocolo": "Prot. ICMS 28/09",
@@ -192,6 +252,116 @@
       "sha256": "300316db4df3cf3692629b34f6d5605f9d9954160bf842599de435ef28074c01"
     },
     {
+      "protocolo": "Prot. ICMS 204/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt204_09",
+      "sha256": "6668afe4bb69a31bec750271fb944cba5a2e31dacd53dc226b26c07531f55f45"
+    },
+    {
+      "protocolo": "Prot. ICMS 194/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt194_09",
+      "sha256": "2a521879c9c09db883f6b081c2b355c02b271441e06aab349aeedd65646af4b2"
+    },
+    {
+      "protocolo": "Prot. ICMS 190/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt190_09",
+      "sha256": "6c2f45028b73f98cde49937fe1a05ebaedc17c9d18be198c72969650751b1a48"
+    },
+    {
+      "protocolo": "Prot. ICMS 158/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt158_09",
+      "sha256": "2ff383dfedbfbbd456389dcb4cfdf3f507851eff8ff37244611980492ee2971d"
+    },
+    {
+      "protocolo": "Prot. ICMS 157/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt157_09",
+      "sha256": "75b71d90126353eab0a5056706bf860ddc1c41759575e083dc52efce6189cbfa"
+    },
+    {
+      "protocolo": "Prot. ICMS 108/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt108_09",
+      "sha256": "9f9ec72a773df38689c4ce5823fbdb3eb045a88acb17d12aba9e0e8c5192fc2f"
+    },
+    {
+      "protocolo": "Prot. ICMS 107/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt107_09",
+      "sha256": "00af9d2b76d55dbd70d03c39f1e774ee460185b085192ac7769236ac734fd926"
+    },
+    {
+      "protocolo": "Prot. ICMS 106/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt106_09",
+      "sha256": "33a5b7ba10a4f7405a5ad058e0daa452bb12c2305a0944b832371ddf87e7e496"
+    },
+    {
+      "protocolo": "Prot. ICMS 99/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt099_09",
+      "sha256": "c9ad2a1bbe069703a9036c6bb4dba3880725ec042a52f3ee4635c06242d4249c"
+    },
+    {
+      "protocolo": "Prot. ICMS 97/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt097_09",
+      "sha256": "f5ff4b6749c2db3e352f1d99545f8648e30f7d5560b18e0cb3a80f1130635ce8"
+    },
+    {
+      "protocolo": "Prot. ICMS 90/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt090_09",
+      "sha256": "2dbbc3474d380e753682fc00c90b45834d1b3bb7561d4e3e6725573556635e0f"
+    },
+    {
+      "protocolo": "Prot. ICMS 85/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt085_09",
+      "sha256": "78833835611e8ac74a68f5df7fbe6ed8122f28e3026d6d3c31380f495449315f"
+    },
+    {
+      "protocolo": "Prot. ICMS 62/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt062_09",
+      "sha256": "c4cd67c596327a819bdf35f341b73e27ce4f084b1fe2eb049e47f0f78c36070b"
+    },
+    {
+      "protocolo": "Prot. ICMS 61/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt061_09",
+      "sha256": "5ca3b9d59bc1b81ad3080f918aa87e19722c49088bb37bcc67f22a3a749e52ab"
+    },
+    {
+      "protocolo": "Prot. ICMS 60/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt060_09",
+      "sha256": "ccea0602626348f38bed1354f7160a4be8c18ebcf49a79742e279286aa5b2b6e"
+    },
+    {
+      "protocolo": "Prot. ICMS 59/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt059_09",
+      "sha256": "53a80472ebc56fa9dd3d7d8c4f8df693b7068199baa5e6fae3c65d42c2ae8cf4"
+    },
+    {
+      "protocolo": "Prot. ICMS 58/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt058_09",
+      "sha256": "d13e17c33c9ebbfd39bce4fe5779876c3ab196d3685216f6340904dd2a461ae1"
+    },
+    {
+      "protocolo": "Prot. ICMS 57/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt057_09",
+      "sha256": "f3cae14a30337c3739889439a1370fff72c581a88f67d852dfb3e959d75f9ec7"
+    },
+    {
+      "protocolo": "Prot. ICMS 38/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt038_09",
+      "sha256": "341dcced0b2b26d97f808fffde6620a2187223d8b2c98c57aedfda721c4e18e3"
+    },
+    {
+      "protocolo": "Prot. ICMS 35/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt035_09",
+      "sha256": "55e1ff9ad1e99b2ce2dde28c6957109a518502dd41cf931028b770e662a12989"
+    },
+    {
+      "protocolo": "Prot. ICMS 30/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt030_09",
+      "sha256": "9251d1c6c033629886a454b1510e2162800ce5a296e03fa5ed7a595bc5006e40"
+    },
+    {
+      "protocolo": "Prot. ICMS 3/09",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt003_09",
+      "sha256": "d50c5de2f610abc8b440ddacfa3be9b3c869c62a481ca1ab144d52560cb1014e"
+    },
+    {
       "protocolo": "Prot. ICMS 26/10",
       "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt026_10",
       "sha256": "e868b487caee7c332a79dfb499db270317869304029e4f805429d435631c61fe"
@@ -200,6 +370,41 @@
       "protocolo": "Prot. ICMS 97/10",
       "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt097_10",
       "sha256": "10ff6b2e5f637310e53c2947286d2e53a519d7e45a1fd4e6aa0b119ea9717ad2"
+    },
+    {
+      "protocolo": "Prot. ICMS 135/10",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt135_10",
+      "sha256": "97441d2af434d0bce60f91b1e61ca920d5a9153a18a314ec41254a8f90085417"
+    },
+    {
+      "protocolo": "Prot. ICMS 134/10",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt134_10",
+      "sha256": "ce3c9ac271b77b65da679add1beb02a77bfe1c74084f626c55092b3318b23983"
+    },
+    {
+      "protocolo": "Prot. ICMS 58/10",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt058_10",
+      "sha256": "fe9ef6bed0e0daa45b93cccd02570e411e962d20ffec370f6eaa5756b8e44147"
+    },
+    {
+      "protocolo": "Prot. ICMS 52/10",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt052_10",
+      "sha256": "a4e10c56c819c4332bdb1bcd568d1bec58888e4e346fca920d2009c48bf3f519"
+    },
+    {
+      "protocolo": "Prot. ICMS 29/10",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt029_10",
+      "sha256": "4e38a7ab5473d3709d8f72778cad10c33b49cafa43fd8dd11a27f598a6898e50"
+    },
+    {
+      "protocolo": "Prot. ICMS 27/10",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt027_10",
+      "sha256": "23aa738210afbf7111b8bb5b5217330ace81882fd0332f59df7e661b82457e0f"
+    },
+    {
+      "protocolo": "Prot. ICMS 25/10",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt025_10",
+      "sha256": "b53b28ad41ad1a364e84e92241e1f25067d18dd5ac93f92121d364d924154dbe"
     },
     {
       "protocolo": "Prot. ICMS 84/11",
@@ -237,6 +442,51 @@
       "sha256": "28683b1d7fe8b0298d37741c2fead5a0f19a53fe3918a207936db5c786b6fddf"
     },
     {
+      "protocolo": "Prot. ICMS 120/11",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt120_11",
+      "sha256": "e32cbb1276627e8d45d2cb89e45c92734104cea42a816a50bebcae4c64f4c804"
+    },
+    {
+      "protocolo": "Prot. ICMS 105/11",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt105_11",
+      "sha256": "8ef756a716e6efcacf63d541cbfeb735825dfb8fca1179fe06858a3ed44b2556"
+    },
+    {
+      "protocolo": "Prot. ICMS 81/11",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt081_11",
+      "sha256": "0c112b32c287c9c240244d9a818ed2d1de58ab3ffa573c66ab81fa6822b437cb"
+    },
+    {
+      "protocolo": "Prot. ICMS 72/11",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt072_11",
+      "sha256": "95e9fc1996976ed974c0c3b1e124325c345342fea6160627226eca87f89e10a7"
+    },
+    {
+      "protocolo": "Prot. ICMS 56/11",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt056_11",
+      "sha256": "5da604b8091d59b57fcf3058d3924a0dbcb747e500f6e4c6469ed49d9b74d46e"
+    },
+    {
+      "protocolo": "Prot. ICMS 49/11",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt049_11",
+      "sha256": "41e6e524a357dac8c5f1af3c3648ebb53ff2998966775508b3ca64b1f16e39a3"
+    },
+    {
+      "protocolo": "Prot. ICMS 26/11",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt026_11",
+      "sha256": "548cde077baa0dad0c39242a88692465a08bd852fd1f7386a4799ed7167d46de"
+    },
+    {
+      "protocolo": "Prot. ICMS 18/11",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt018_11",
+      "sha256": "78f532ff746f9928b192272652e5d01d4eb53e4b8d4308606c213530fcf4ea7d"
+    },
+    {
+      "protocolo": "Prot. ICMS 17/11",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt017_11",
+      "sha256": "9ece95aa724f0d776459d96fb99e281a1e1ca589869380b76e0f16ceba0754cd"
+    },
+    {
       "protocolo": "Prot. ICMS 31/12",
       "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt031_12",
       "sha256": "2644698df4cd331731316f998dc904ee2bc15523664454da85486a048622a004"
@@ -255,6 +505,66 @@
       "protocolo": "Prot. ICMS 217/12",
       "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt217_12",
       "sha256": "8d368ded063c6d0687f6373d6c82edb6a8a5bf54518308bb1233323e5085e9d2"
+    },
+    {
+      "protocolo": "Prot. ICMS 111/12",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt111_12",
+      "sha256": "05df6345e0223ea7019b778262c121cf786fd15732018b4d68433dd795f19c01"
+    },
+    {
+      "protocolo": "Prot. ICMS 110/12",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt110_12",
+      "sha256": "4f593234bee6c83d5e65e784c1bd0a54c01ee074bbc72ebab75999e0a9002bac"
+    },
+    {
+      "protocolo": "Prot. ICMS 40/12",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt040_12",
+      "sha256": "34ca4fb0900657dd116024514dbd57daa1cc80a37c3b0f6ca6af96464e1bd04c"
+    },
+    {
+      "protocolo": "Prot. ICMS 36/12",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt036_12",
+      "sha256": "7f38e01b099017ebd9cd4bc843aef9def5194288bdc97353440a59eaeeec30f1"
+    },
+    {
+      "protocolo": "Prot. ICMS 30/12",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt030_12",
+      "sha256": "5735baa9ebf8059acd9b3f41c710b2db1f26498e7ceaef4f1ebaa6bb115f8688"
+    },
+    {
+      "protocolo": "Prot. ICMS 29/12",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt029_12",
+      "sha256": "246ff69f31008724ccfb0b5eb7730c47b0f80413d6926a186e2cb31fe7c06742"
+    },
+    {
+      "protocolo": "Prot. ICMS 28/12",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt028_12",
+      "sha256": "5d49cc2cb64d014cee755d673506c873339acf0991a214063bef2a7e7fed1547"
+    },
+    {
+      "protocolo": "Prot. ICMS 27/12",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt027_12",
+      "sha256": "08c18c45b569822d339777040dc9c93b5ca8206aa2a281bbfd6a8056d7bffc51"
+    },
+    {
+      "protocolo": "Prot. ICMS 26/12",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt026_12",
+      "sha256": "9aee59d766da298bd279b3c6fb71289fdfdd4f85688b9061465a9bd119a89581"
+    },
+    {
+      "protocolo": "Prot. ICMS 21/12",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt021_12",
+      "sha256": "2c4dcb12227d8a814185665a86a587ad3b4a676bc3a9c4ee249f0e52956dd2c6"
+    },
+    {
+      "protocolo": "Prot. ICMS 3/12",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt003_12",
+      "sha256": "069d1ba247684a14e14d7883e62db29bf7af9fd802b56e8ad680afe5a943a955"
+    },
+    {
+      "protocolo": "Prot. ICMS 2/12",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt002_12",
+      "sha256": "56ddb056b19a61940c9680d004acf89ec028eec88a72b5d63928dd161b20a7fa"
     },
     {
       "protocolo": "Prot. ICMS 30/13",
@@ -282,6 +592,36 @@
       "sha256": "cafd079b6548475672231a77c25e397d4feb6506150310d3dc816251532d710a"
     },
     {
+      "protocolo": "Prot. ICMS 133/13",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt133_13",
+      "sha256": "4ae5a6febf04aac10389aef308771867420bbec5f7827377e1e5f1c9f610b599"
+    },
+    {
+      "protocolo": "Prot. ICMS 126/13",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt126_13",
+      "sha256": "5b7b8389764d46580a254aebb662953de1b8befd2e18082db44c9257702dcb99"
+    },
+    {
+      "protocolo": "Prot. ICMS 124/13",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt124_13",
+      "sha256": "f3b9649b73b18247509a07eed7d966f3bf1abc20432a85b83b236888762676a0"
+    },
+    {
+      "protocolo": "Prot. ICMS 107/13",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt107_13",
+      "sha256": "79791a73ab1fb714d222a34bbf45d015f929eb62c78ad3d651c00c66acc3a8fd"
+    },
+    {
+      "protocolo": "Prot. ICMS 74/14",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt074_14",
+      "sha256": "12fd6c41b0fbb76037ee8fcc69a4d27520a484af6b7db9c5d3c57150fdf7ce74"
+    },
+    {
+      "protocolo": "Prot. ICMS 66/14",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt066_14",
+      "sha256": "e0c8b96082cea0df49d2f6f07f04060806ac8fedf5a69a9b8acbb62fa45de6f0"
+    },
+    {
       "protocolo": "Prot. ICMS 14/16",
       "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt014_16",
       "sha256": "f604c8dfa9c96913e3dd4e23bd1c41437d2def6e2257d216936ab78734d25ddd"
@@ -297,16 +637,53 @@
       "sha256": "ac99b39f622c9de00d7ecfb8f7641d474b270ccef5d8740502ecc57aa4c5e047"
     }
   ],
-  "obtido_em": "2026-11-11T01:48:41+00:00",
-  "data_referencia": "2026-11-10",
+  "obtido_em": "2026-12-15T11:53:27+00:00",
+  "data_referencia": "2026-12-15",
   "escopo": "todos os protocolos ICMS de ST vigentes no Confaz (catálogo) mais os revogados já lidos; matriz SP -> destino e matriz origem -> destino de todos os signatários",
+  "atos_nao_consolidados": [
+    {
+      "ato": "Prot. ICMS 135/26",
+      "alvo": "Prot. ICMS 60/11",
+      "operacao": "excluir_signatario",
+      "efeitos_desde": "2027-02-01",
+      "situacao": "aguardando_efeito"
+    },
+    {
+      "ato": "Prot. ICMS 145/26",
+      "alvo": "Prot. ICMS 128/10",
+      "operacao": "revogar_protocolo",
+      "efeitos_desde": "2027-02-01",
+      "situacao": "aplicado"
+    },
+    {
+      "ato": "Prot. ICMS 153/26",
+      "alvo": "Prot. ICMS 45/13",
+      "operacao": "revogar_itens",
+      "efeitos_desde": "2027-02-01",
+      "situacao": "aplicado"
+    },
+    {
+      "ato": "Prot. ICMS 156/26",
+      "alvo": "Prot. ICMS 15/07",
+      "operacao": "excluir_cests",
+      "efeitos_desde": "2027-01-01",
+      "situacao": "aguardando_efeito"
+    },
+    {
+      "ato": "Prot. ICMS 156/26",
+      "alvo": "Prot. ICMS 15/07",
+      "operacao": "excluir_cests",
+      "efeitos_desde": "2027-02-01",
+      "situacao": "aguardando_efeito"
+    }
+  ],
   "contagens": {
-    "protocolos": 59,
-    "redacoes": 7330,
-    "itens_vigentes": 1529,
-    "linhas_matriz": 1777,
-    "linhas_matriz_origem_destino": 90702,
-    "divergencias_da_fonte": 35,
+    "protocolos": 127,
+    "redacoes": 9221,
+    "itens_vigentes": 2664,
+    "linhas_matriz": 2473,
+    "linhas_matriz_origem_destino": 96454,
+    "divergencias_da_fonte": 43,
     "notas_nao_associadas": 30
   }
 }

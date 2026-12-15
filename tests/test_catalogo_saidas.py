@@ -45,3 +45,26 @@ def test_datas_antes_e_depois_da_norma():
         date(2026, 11, 10))
     assert [(e["uf"], e["norma"], e["desde"]) for e in ev] == [
         ("SP", "Prot. ICMS 93/26", "2026-10-01"), ("PA", "Prot. ICMS 07/18", "2018-02-21"), ("DF", "Despacho 88/08", "")]
+
+
+def _pagina(clausula: str) -> str:
+    return ('<html><body><div id="content"><p>Os Estados do Rio Grande do Sul e São Paulo, neste ato representados '
+            'pelos seus Secretários de Fazenda, resolvem celebrar o seguinte P R O T O C O L O</p>'
+            f'<p>Cláusula primeira {clausula}</p><p>Cláusula segunda O imposto será retido.</p></div></body></html>')
+
+
+def test_remetente_restrito_pela_redacao_por_importador():
+    # Redação do Prot. ICMS 99/07 (Confaz, lida em 15/12/2026): a ST só vale quando quem remete é importador
+    # ou industrial fabricante; o atacadista que revende não retém por este protocolo.
+    r = c.ler(_pagina("Nas operações interestaduais com peças listadas no Anexo Único deste Protocolo, destinadas ao "
+                      "Estado do Rio Grande do Sul ou ao Estado de São Paulo, por importador ou industrial fabricante, "
+                      "por qualquer de seus estabelecimentos localizados nestes Estados, fica atribuída ao "
+                      "estabelecimento remetente a responsabilidade pela retenção do ICMS."), date(2026, 12, 15))
+    assert r["remetente"] == "industrial_ou_importador"
+
+
+def test_remetente_qualquer_sem_restricao():
+    r = c.ler(_pagina("Nas operações interestaduais com peças listadas no Anexo Único deste Protocolo, destinadas ao "
+                      "Estado do Rio Grande do Sul ou ao Estado de São Paulo, fica atribuída ao estabelecimento "
+                      "remetente a responsabilidade pela retenção do ICMS."), date(2026, 12, 15))
+    assert r["remetente"] == "qualquer"
