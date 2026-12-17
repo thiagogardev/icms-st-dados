@@ -1,0 +1,46 @@
+name: publicar no PyPI
+
+# Publica o pacote icms-st quando a norma muda (os arquivos que vão no pacote) ou o código do pacote
+# muda, e quando alguém dispara à mão. Usa a publicação confiável do PyPI (Trusted Publishing):
+# nenhuma senha ou token fica guardado no GitHub.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - dados/conv142/itens_historico.csv
+      - dados/conv142/segmentos.csv
+      - dados/protocolos/matriz_origem_destino.csv
+      - dados/protocolos/protocolos.csv
+      - dados/estados/aliquotas_internas.csv
+      - src/icms_st/**
+      - pyproject.toml
+      - PACOTE.md
+
+permissions:
+  contents: read
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write # a prova de identidade que o PyPI confere
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt build
+      # A versão é a data dos dados; se essa data já foi publicada, vira .post1, .post2...
+      - name: montar o pacote
+        run: |
+          python scripts/empacotar.py
+          V=$(python -c "import sys; sys.path.insert(0,'src'); import icms_st; print(icms_st.__version__)")
+          N=0
+          while curl -sf "https://pypi.org/pypi/icms-st/${V}$( [ $N -gt 0 ] && echo .post$N )/json" > /dev/null; do N=$((N+1)); done
+          if [ $N -gt 0 ]; then python scripts/empacotar.py --pos $N; fi
+          pytest -q
+          python -m build
+      - uses: pypa/gh-action-pypi-publish@release/v1
