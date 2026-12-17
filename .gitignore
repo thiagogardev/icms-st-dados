@@ -2,3 +2,10 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Pacote Python: gerados por scripts/empacotar.py
+src/icms_st/dados/
+src/icms_st/_versao.py
+build/
+dist/
+*.egg-info/

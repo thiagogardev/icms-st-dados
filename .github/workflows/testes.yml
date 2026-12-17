@@ -21,5 +21,7 @@ jobs:
           python-version: ${{ matrix.python }}
           cache: pip
       - run: pip install -r requirements.txt
+      # O pacote Python (src/icms_st) leva uma cópia dos dados: monta antes de testar.
+      - run: python scripts/empacotar.py
       # Os testes leem os CSVs já publicados em dados/ e conferem com os gabaritos; não acessam a internet.
       - run: pytest -q

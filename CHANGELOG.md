@@ -7,6 +7,10 @@ publicado conta como mudança incompatível.
 ## [Não publicado]
 
 ### Adicionado
+- Pacote Python `icms-st` (src/icms_st): consulta por NCM e CEST com a vigência de cada redação,
+  protocolos entre estados e alíquotas internas, sem dependências e sem acessar a internet, com linha
+  de comando. A versão do pacote é a data dos dados (2026.12.17). Montagem em `scripts/empacotar.py`,
+  descrição em `PACOTE.md` (17/12).
 - Testes automáticos no GitHub Actions (Python 3.11, 3.12 e 3.13) a cada push e pull request.
 - Diagrama do fluxo de dados no README, CHANGELOG e guia de contribuição.
 

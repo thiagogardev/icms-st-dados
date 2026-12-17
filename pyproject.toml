@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icms-st"
+dynamic = ["version"]
+description = "ICMS ST por NCM e CEST: Convênio ICMS 142/2018 com a vigência de cada redação, protocolos entre estados e alíquotas internas, sem acessar a internet"
+readme = "PACOTE.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Thiago Garofalo" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["icms", "substituicao tributaria", "icms-st", "cest", "ncm", "confaz", "nfe", "brasil", "tributario"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Natural Language :: Portuguese (Brazilian)",
+  "Intended Audience :: Developers",
+  "Topic :: Office/Business :: Financial :: Accounting",
+]
+
+[project.urls]
+Repositorio = "https://github.com/thiagogardev/icms-st-dados"
+Dados = "https://github.com/thiagogardev/icms-st-dados/tree/main/dados"
+Mudancas = "https://github.com/thiagogardev/icms-st-dados/blob/main/CHANGELOG.md"
+
+[project.scripts]
+icms-st = "icms_st.__main__:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "icms_st._versao.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+icms_st = ["dados/*.csv", "dados/*.csv.gz", "dados/*.json", "py.typed"]

@@ -17,6 +17,18 @@ qualquer pessoa possa refazer e conferir.
 > redações no histórico (136 anteriores, 12 revogadas, 29 que nunca tiveram
 > efeito) e 222 itens do Anexo XXVII.
 
+## Usar em Python
+
+Os mesmos dados, com a consulta pronta, no pacote [`icms-st`](PACOTE.md):
+
+```python
+import icms_st
+icms_st.cests_por_ncm("4011.10.00", data="2026-12-17")[0].cest          # '16.001.00'
+icms_st.protocolos_por_ncm("32149000", origem="SP", destino="ES")      # Prot. ICMS 20/13, MVA 37%
+```
+
+Para montar a partir de um clone: `python scripts/empacotar.py && python -m build`.
+
 ## Como os dados são feitos
 
 ```mermaid
