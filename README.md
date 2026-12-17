@@ -29,6 +29,9 @@ icms_st.protocolos_por_ncm("32149000", origem="SP", destino="ES")      # Prot. I
 
 Para montar a partir de um clone: `python scripts/empacotar.py && python -m build`.
 
+Em JavaScript (Node 18+), o pacote [`icms-st` do npm](npm/README.md) responde igual:
+`cestsPorNcm("4011.10.00")`, `protocolosPorNcm("32149000", "SP", "ES")`.
+
 ## Como os dados são feitos
 
 ```mermaid

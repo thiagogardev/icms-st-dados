@@ -1,0 +1,49 @@
+{
+  "name": "icms-st",
+  "version": "0.0.0",
+  "description": "ICMS ST por NCM e CEST: Convênio ICMS 142/2018 com a vigência de cada redação, protocolos entre estados e alíquotas internas, sem dependências e sem acessar a internet",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "bin": {
+    "icms-st": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cli.js",
+    "dados/*.json.gz"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "icms",
+    "icms-st",
+    "substituicao-tributaria",
+    "cest",
+    "ncm",
+    "confaz",
+    "nfe",
+    "brasil",
+    "tributario"
+  ],
+  "author": "Thiago Garofalo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thiagogardev/icms-st-dados.git",
+    "directory": "npm"
+  },
+  "homepage": "https://github.com/thiagogardev/icms-st-dados#readme",
+  "bugs": "https://github.com/thiagogardev/icms-st-dados/issues"
+}

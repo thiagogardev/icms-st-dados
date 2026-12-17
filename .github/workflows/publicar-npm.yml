@@ -1,0 +1,49 @@
+name: publicar no npm
+
+# Publica o pacote icms-st no npm quando a norma muda (os arquivos que vão no pacote) ou o código do
+# pacote muda, e quando alguém dispara à mão. Usa a publicação confiável do npm (Trusted Publishing):
+# nenhum token fica guardado no GitHub. A primeira versão foi publicada à mão.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - dados/conv142/itens_historico.csv
+      - dados/protocolos/matriz_origem_destino.csv
+      - dados/estados/aliquotas_internas.csv
+      - npm/**
+      - scripts/empacotar_npm.py
+
+permissions:
+  contents: read
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment: npm
+    permissions:
+      id-token: write # a prova de identidade que o npm confere
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+      # A versão é a data dos dados (AAAA.MDD.N); se já existe no npm, N sobe.
+      - name: montar e testar
+        run: |
+          python scripts/empacotar.py
+          python scripts/empacotar_npm.py
+          V=$(node -p "require('./npm/package.json').version")
+          N=0
+          while [ -n "$(npm view "icms-st@${V%.*}.$N" version 2>/dev/null)" ]; do N=$((N+1)); done
+          if [ $N -gt 0 ]; then python scripts/empacotar_npm.py --pos $N; fi
+          cp LICENSE npm/LICENSE
+          cd npm && npm test
+      - name: publicar
+        working-directory: npm
+        run: npm publish --provenance --access public

@@ -23,5 +23,11 @@ jobs:
       - run: pip install -r requirements.txt
       # O pacote Python (src/icms_st) leva uma cópia dos dados: monta antes de testar.
       - run: python scripts/empacotar.py
+      - run: python scripts/empacotar_npm.py
       # Os testes leem os CSVs já publicados em dados/ e conferem com os gabaritos; não acessam a internet.
       - run: pytest -q
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm test
+        working-directory: npm

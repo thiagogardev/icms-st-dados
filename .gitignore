@@ -9,3 +9,7 @@ src/icms_st/_versao.py
 build/
 dist/
 *.egg-info/
+# Pacote npm: gerados por scripts/empacotar_npm.py
+npm/dados/
+npm/LICENSE
+*.tgz
