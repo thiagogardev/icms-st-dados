@@ -483,11 +483,33 @@ def _romano_de(n: int) -> str:
     return saida
 
 
-def baixar() -> bytes:
+def baixar_com_tentativas(url: str, timeout: float, tentativas: int = 4, espera: float = 20) -> bytes:
+    """GET no Confaz com novas tentativas: o servidor dele às vezes demora ou cai por alguns minutos.
+
+    Tenta de novo em erro de rede, tempo esgotado ou resposta 5xx, esperando 20, 40 e 60 s.
+    Erro 4xx (página que não existe) não adianta repetir e sobe na hora.
+    """
+    import time
+
     import httpx
-    r = httpx.get(URL, headers={"User-Agent": USER_AGENT}, timeout=120, follow_redirects=True)
-    r.raise_for_status()
-    return r.content
+    for n in range(1, tentativas + 1):
+        try:
+            r = httpx.get(url, headers={"User-Agent": USER_AGENT}, timeout=timeout, follow_redirects=True)
+            if r.status_code < 500:
+                r.raise_for_status()
+                return r.content
+            erro: Exception = httpx.HTTPStatusError(f"HTTP {r.status_code}", request=r.request, response=r)
+        except httpx.TransportError as e:
+            erro = e
+        if n == tentativas:
+            raise erro
+        print(f"aviso: {url} falhou ({type(erro).__name__}), tentativa {n} de {tentativas}", file=sys.stderr)
+        time.sleep(espera * n)
+    raise AssertionError("inalcançável")
+
+
+def baixar() -> bytes:
+    return baixar_com_tentativas(URL, timeout=120)
 
 
 def main(argv: list[str] | None = None) -> int:

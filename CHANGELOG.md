@@ -15,6 +15,12 @@ publicado conta como mudança incompatível.
   por `scripts/empacotar_npm.py`; versão AAAA.MDD.N (2026.1217.0) (17/12).
 - Testes automáticos no GitHub Actions (Python 3.11, 3.12 e 3.13) a cada push e pull request.
 - Diagrama do fluxo de dados no README, CHANGELOG e guia de contribuição.
+- Modelos de issue (dado errado; falta um segmento ou um estado) e índice no topo do README (18/12).
+
+### Corrigido
+- Geração diária: as buscas no Confaz tentam de novo (até 4 vezes) em tempo esgotado, erro de rede ou
+  resposta 5xx, e a geração descarta o que uma execução interrompida deixou em `dados/`. Em 18/12 um
+  tempo esgotado parou a geração e o arquivo alterado faria o `git pull` falhar nos dias seguintes.
 
 ## [0.1.0] - 2026-11-14
 

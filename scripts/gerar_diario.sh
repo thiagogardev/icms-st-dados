@@ -16,6 +16,11 @@ cd "$(dirname "$0")/.."
 PY=.venv/bin/python
 echo "== $(date -Iseconds) início"
 
+# Uma execução anterior que parou no meio (ex.: o Confaz não respondeu) deixa dados/ pela metade,
+# e com arquivo alterado o git pull recusa: a rotina ficaria parada para sempre. Descarta só o que
+# está em dados/ (tudo ali é refeito logo abaixo); o código nunca é tocado.
+git checkout -q -- dados
+git clean -fdq -- dados
 git pull -q --rebase
 $PY scripts/conv142.py
 if [ "${CATALOGO:-0}" = "1" ] || [ "$(date +%u)" = "1" ]; then

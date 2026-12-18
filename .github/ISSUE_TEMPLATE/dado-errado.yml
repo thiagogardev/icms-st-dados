@@ -1,0 +1,30 @@
+name: Dado errado
+description: Um CEST, NCM, protocolo, MVA ou alíquota diferente da norma oficial
+labels: ["dado errado"]
+body:
+  - type: input
+    id: onde
+    attributes:
+      label: Onde está o erro
+      description: Arquivo, função do pacote ou CEST/NCM consultado
+      placeholder: "cests_por_ncm('4011.10.00') ou dados/conv142/itens_vigentes.csv, CEST 16.001.00"
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que veio e o que deveria vir
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte oficial
+      description: Link do convênio, protocolo, decreto ou portaria que mostra o valor certo
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do pacote (se usou pip ou npm)
+      placeholder: "2026.12.17"

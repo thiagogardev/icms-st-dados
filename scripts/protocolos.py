@@ -36,7 +36,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from conv142 import USER_AGENT, Nota, chave_item, datas, itens_citados, texto  # noqa: E402
+from conv142 import USER_AGENT, Nota, baixar_com_tentativas, chave_item, datas, itens_citados, texto  # noqa: E402
 import atos_nao_consolidados  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -784,10 +784,7 @@ def texto_do_conteudo(pagina: str) -> str:
 
 
 def baixar(pagina: str) -> bytes:
-    import httpx
-    r = httpx.get(BASE_URL + pagina, headers={"User-Agent": USER_AGENT}, timeout=90, follow_redirects=True)
-    r.raise_for_status()
-    return r.content
+    return baixar_com_tentativas(BASE_URL + pagina, timeout=90)
 
 
 def main(argv: list[str] | None = None) -> int:

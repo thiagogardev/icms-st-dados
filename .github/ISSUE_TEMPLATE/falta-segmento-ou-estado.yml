@@ -1,0 +1,23 @@
+name: Falta um segmento ou um estado
+description: Pedir uma lista estadual, um protocolo, uma MVA ou outro conjunto que ainda não está aqui
+labels: ["pedido"]
+body:
+  - type: input
+    id: o-que
+    attributes:
+      label: O que falta
+      placeholder: "MVA de autopeças no RN; lista de ST do AM; protocolo X entre SP e MG"
+    validations:
+      required: true
+  - type: textarea
+    id: uso
+    attributes:
+      label: Para que você usaria
+      description: O caso de uso ajuda a decidir a ordem (emissão de NF-e, cotação, auditoria, ERP...)
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte oficial, se souber
+      description: Link da Sefaz, do RICMS ou do Confaz

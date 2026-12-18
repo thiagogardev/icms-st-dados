@@ -1,6 +1,8 @@
 # ICMS ST: dados abertos do Convênio ICMS 142/2018
 
 [![testes](https://github.com/thiagogardev/icms-st-dados/actions/workflows/testes.yml/badge.svg)](https://github.com/thiagogardev/icms-st-dados/actions/workflows/testes.yml)
+[![PyPI](https://img.shields.io/pypi/v/icms-st?label=pip%20install%20icms-st)](https://pypi.org/project/icms-st/)
+[![npm](https://img.shields.io/npm/v/icms-st?label=npm%20install%20icms-st)](https://www.npmjs.com/package/icms-st)
 
 A lista nacional de bens sujeitos à substituição tributária do ICMS (CEST,
 NCM/SH, descrição e segmento), extraída do texto consolidado do Confaz e
@@ -13,9 +15,23 @@ notas de texto livre. Não existe planilha nem API oficial. Este repositório
 transforma essa página em tabelas e mantém o código que faz isso, para que
 qualquer pessoa possa refazer e conferir.
 
-> Situação em 08/11/2026: **1.043 CESTs vigentes** em 25 segmentos, 1.220
+> Situação em 17/12/2026: **1.043 CESTs vigentes** em 25 segmentos, 1.238
 > redações no histórico (136 anteriores, 12 revogadas, 29 que nunca tiveram
-> efeito) e 222 itens do Anexo XXVII.
+> efeito e 18 futuras, do Conv. ICMS 166/26, que valem a partir de 01/01/2027)
+> e 222 itens do Anexo XXVII. Os dados são refeitos todo dia a partir do
+> Confaz; a data e o resultado da última geração ficam em
+> [`dados/geracao.json`](dados/geracao.json).
+
+**Nesta página:** [usar em Python e JavaScript](#usar-em-python) ·
+[como os dados são feitos](#como-os-dados-são-feitos) · [arquivos](#arquivos) ·
+[limites](#limites) · [protocolos entre estados](#protocolos-de-materiais-de-construção-com-sp) ·
+[listas estaduais](#fontes-estaduais-situação-das-27-ufs) (MG, PR, RS, BA, MT, PE, AL, GO, SC, SP, PB) ·
+[alíquotas internas e FCP](#alíquotas-internas-e-fcp-dos-27-estados) · [TIPI](#tipi-alíquotas-do-ipi) ·
+[TEC](#tec-alíquota-do-imposto-de-importação) · [como contribuir](CONTRIBUTING.md) ·
+[English summary](#english-summary)
+
+Faltou um segmento, um estado ou achou um dado errado?
+[Abra uma issue](https://github.com/thiagogardev/icms-st-dados/issues/new/choose) com a fonte oficial.
 
 ## Usar em Python
 
@@ -794,8 +810,10 @@ Convênio ICMS 142/2018, parsed from the official Confaz consolidated HTML page
 (the only format published). Each row is one wording of an item (CEST code,
 NCM/HS codes, legal description) with its effective dates, so you can tell what
 applies today, what applied before, and which agreement changed it. As of
-2026-11-08: 1,043 valid CEST codes across 25 segments and 1,220 wordings in
-the history. The parser is tolerant to the free-text notes, logs every
+2026-12-17: 1,043 valid CEST codes across 25 segments and 1,238 wordings in
+the history, regenerated daily from Confaz. Also inter-state ST protocols, state
+lists and internal rates. Query it with `pip install icms-st` (Python) or
+`npm install icms-st` (JavaScript). The parser is tolerant to the free-text notes, logs every
 inconsistency found in the source, and is validated against São Paulo's state
 list. Data under CC BY 4.0, code under MIT.
 
