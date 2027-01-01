@@ -49,6 +49,9 @@ _ROMANOS = {"I": 1, "V": 5, "X": 10, "L": 50}
 
 
 def texto(el) -> str:
+    # Códigos em linhas separadas por <br> ("2201.10.00<br>2201.90.00") sairiam grudados no text_content().
+    for br in el.iter("br"):
+        br.tail = " " + (br.tail or "").lstrip()
     return unicodedata.normalize("NFC", re.sub(r"\s+", " ", el.text_content()).strip())
 
 
@@ -208,15 +211,37 @@ def ler_html(pagina: str, ref: date) -> dict:
     divergencias: list[dict] = []
 
     anexo, titulo_anexo = None, []
+    # Anexo inteiro com nova redação: a nota fica fora da tabela, antes do título do anexo, e a tabela
+    # antiga vem logo depois da nova, precedida de "Redação original, efeitos até ...".
+    nota_proximo: Nota | None = None    # "Nova redação dada ao Anexo XIV pelo ...", antes do título
+    nota_anexo: Nota | None = None      # a mesma nota, já no anexo a que se refere
+    anexo_anterior: Nota | None = None  # as próximas tabelas deste anexo são a redação anterior
     for el in raiz.iter("p", "table"):
         if el.tag == "p":
             if el.xpath("ancestor::table"):
                 continue
-            if "A6-1Subtitulo" in (el.get("class") or ""):
+            classe = el.get("class") or ""
+            if "A8-1" in classe or "A8-2" in classe:
+                n = ler_nota(texto(el), classe)
+                if n.tipo == "nova_redacao" and not n.itens and re.search(r"\bAnexo [IVXL]+\b", n.texto, re.I):
+                    nota_proximo = n
+                elif n.tipo == "anterior" and anexo is not None:
+                    anexo_anterior = n
+                elif anexo is not None:
+                    notas_soltas.append({"anexo": anexo, "nota": n.texto})
+                continue
+            if "A6-1Subtitulo" in classe:
                 t = texto(el)
                 m = re.match(r"^ANEXO ([IVXL]+)\b", t)
                 if m:
                     anexo, titulo_anexo = m.group(1), []
+                    nota_anexo = anexo_anterior = None
+                    if nota_proximo is not None:
+                        if re.search(rf"\bAnexo {anexo}\b", nota_proximo.texto, re.I):
+                            nota_anexo = nota_proximo
+                        else:
+                            notas_soltas.append({"anexo": anexo, "nota": nota_proximo.texto})
+                        nota_proximo = None
                 else:
                     titulo_anexo.append(t)
             continue
@@ -231,7 +256,7 @@ def ler_html(pagina: str, ref: date) -> dict:
             continue
         if 2 <= num <= 27:
             _ler_tabela(el, anexo, num, " ".join(titulo_anexo), segmentos, redacoes, escala, notas_soltas, repetidas,
-                        divergencias)
+                        divergencias, nota_anexo, anexo_anterior)
 
     for r in redacoes:
         r.calcular_situacao(ref)
@@ -245,11 +270,13 @@ def _segmento(segmentos: dict, cest: str, titulo: str) -> dict:
     return segmentos.get(int(cest[:2]), {"codigo": cest[:2], "segmento": titulo})
 
 
-def _ler_tabela(tabela, anexo, num, titulo, segmentos, redacoes, escala, notas_soltas, repetidas, divergencias) -> None:
+def _ler_tabela(tabela, anexo, num, titulo, segmentos, redacoes, escala, notas_soltas, repetidas, divergencias,
+                nota_anexo: Nota | None = None, anexo_anterior: Nota | None = None) -> None:
     nota_atual: Nota | None = None      # nota que precede linhas vigentes
     bloco_ant: set[str] = set()         # itens cujas próximas linhas são redações anteriores
     ultimo_vigente: str | None = None
     nota_colada = False                 # a linha anterior foi uma nota de nova redação/acréscimo
+    ant_colada = False                  # a linha anterior foi uma nota de redação anterior
     nota_ant: Nota | None = None        # nota que precede linhas anteriores (verdes)
     revogacao: Nota | None = None
     subgrupo = ""
@@ -282,6 +309,7 @@ def _ler_tabela(tabela, anexo, num, titulo, segmentos, redacoes, escala, notas_s
         if tipo == "nota":
             n = ler_nota(" ".join(cel), " ".join(tr.xpath(".//p/@class")))
             nota_colada = n.tipo in ("nova_redacao", "acrescimo")
+            ant_colada = n.tipo == "anterior"
             if n.tipo == "anterior":
                 nota_ant = n
                 # As linhas seguintes do mesmo item são redações anteriores,
@@ -313,13 +341,20 @@ def _ler_tabela(tabela, anexo, num, titulo, segmentos, redacoes, escala, notas_s
 
         item, cest, ncm, desc = cel[0], cel[1], cel[2], " ".join(cel[3:])
         if num == 27:
-            if tipo == "vigente":
+            if tipo == "vigente" and anexo_anterior is None:
                 escala.append({"subgrupo": subgrupo, "item": item, "cest": cest, "ncm_sh": ncm, "descricao": desc})
             continue
 
         k = chave_item(item)
         seg = _segmento(segmentos, cest, titulo)
         colada, nota_colada = nota_colada, False
+        colada_ant, ant_colada = ant_colada, False
+        if anexo_anterior is not None:
+            # Tabela da redação anterior do anexo inteiro. A nota de um item só vale para ele (a linha logo
+            # abaixo ou os itens que ela cita); os demais terminam na data da nota do anexo.
+            tipo = "anterior"
+            if nota_ant is None or not (colada_ant or k in nota_ant.itens):
+                nota_ant = anexo_anterior
         if tipo == "vigente" and k in bloco_ant:
             tipo = "anterior"
             divergencias.append({"anexo": anexo, "item": item, "cest": cest,
@@ -339,6 +374,8 @@ def _ler_tabela(tabela, anexo, num, titulo, segmentos, redacoes, escala, notas_s
                                      "problema": f"nota colada na linha cita outro item: {n.texto}"})
             elif nota_atual is not None and nota_atual.usada:
                 nota_atual = None
+            if n is None:
+                n = nota_anexo
             revogacao, nota_ant = None, None
             ultimo_vigente = k
             redacoes.append(Redacao(

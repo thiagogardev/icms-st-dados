@@ -29,6 +29,9 @@ else
   echo "catálogo só às segundas"
 fi
 $PY scripts/protocolos.py
+# Monta o pacote antes: sem ele os testes de tests/test_pacote.py são pulados, e foi assim que os dados
+# errados de 01/01/2027 chegaram ao repositório. Teste que falha para aqui, sem commit nem envio.
+$PY scripts/empacotar.py
 $PY -m pytest -q
 
 $PY - <<'EOF'

@@ -18,6 +18,10 @@ publicado conta como mudança incompatível.
 - Modelos de issue (dado errado; falta um segmento ou um estado) e índice no topo do README (18/12).
 
 ### Corrigido
+- Anexo XIV (medicamentos) com nova redação no texto consolidado do Conv. ICMS 166/26: a tabela antiga, que
+  vem depois da nova na página, entrou como vigente na geração de 01/01/2027. Agora termina em 31/12/2026.
+- NCMs separados por quebra de linha na página saíam grudados (ex.: 2201.10.002201.90.00) (01/01/2027).
+- Geração diária: monta o pacote antes dos testes, para que os testes do pacote também barrem o envio.
 - Geração diária: as buscas no Confaz tentam de novo (até 4 vezes) em tempo esgotado, erro de rede ou
   resposta 5xx, e a geração descarta o que uma execução interrompida deixou em `dados/`. Em 18/12 um
   tempo esgotado parou a geração e o arquivo alterado faria o `git pull` falhar nos dias seguintes.

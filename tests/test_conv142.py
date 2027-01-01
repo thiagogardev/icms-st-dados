@@ -150,3 +150,48 @@ def test_itens_citados_listas_e_intervalos():
 def test_validacao_aponta_cest_vigente_duplicado():
     d = ler(linha("1.0", "01.001.00", "3815", "A"), linha("1.1", "01.001.00", "3815", "B"))
     assert any("01.001.00" in a for a in c.validar(d))
+
+
+def test_ncms_separados_por_br_nao_grudam():
+    (r,) = ler(linha("3.0", "01.003.00", "2201.10.00<br>2201.90.00", "Água"))["redacoes"]
+    assert r.ncm_sh.split() == ["2201.10.00", "2201.90.00"]
+
+
+def test_anexo_inteiro_com_nova_redacao():
+    # Anexo XIV em 01/01/2027 (Conv. ICMS 166/26): notas fora da tabela e a tabela antiga depois da nova.
+    antiga = (
+        anterior("1.0", "01.001.00", "3003", "Referência - positiva")
+        + anterior("1.1", "01.001.01", "3003", "Referência - negativa")
+        + nota("Redação anterior dada ao item 5.0 do Anexo II pelo Conv. ICMS 38/19, efeitos de 01.07.19 a 31.12.26.", "A8-2RemissaoAnt")
+        + anterior("5.1", "01.005.01", "3006", "Contraceptivos de referência")
+        + nota("Redação original, efeitos até 30.06.19.", "A8-2RemissaoAnt")
+        + anterior("5.1", "01.005.01", "3006", "Contraceptivos")
+        + anterior("6.0", "01.006.00", "2936", "Vitaminas - neutra"))
+    pag = pagina(linha("1.0", "01.001.00", "3003", "Referência")).replace(
+        '<p class="A6-1Subtitulo">ANEXO II</p>',
+        '<p class="A8-1Remissao">Nova redação dada ao Anexo II pelo Convênio ICMS 166/26, efeitos a partir de 01.01.27.</p>'
+        '<p class="A6-1Subtitulo">ANEXO II</p>').replace(
+        "</div></body>",
+        '<p class="A8-2RemissaoAnt">Redação original, efeitos até 31.12.26.</p><p class="A8-3RedacaoAnt">ANEXO II</p>'
+        f"<table>{CAB}{antiga}</table>"
+        f'<p class="A6-1Subtitulo">ANEXO III</p><table>{CAB}{linha("1.0", "02.001.00", "2203", "Cerveja")}</table></div></body>')
+    d = c.ler_html(pag, date(2027, 1, 1))
+    vig = [(r.cest, r.vigencia_inicio, r.norma_alteradora) for r in d["redacoes"] if r.situacao == "vigente"]
+    assert vig == [("01.001.00", date(2027, 1, 1), "Conv. ICMS 166/26"), ("02.001.00", None, None)]
+    fins = [(r.item, r.vigencia_inicio, r.vigencia_fim) for r in d["redacoes"] if r.situacao == "anterior"]
+    f = date(2026, 12, 31)
+    assert fins == [("1.0", None, f), ("1.1", None, f), ("5.1", date(2019, 7, 1), f),
+                    ("5.1", None, date(2019, 6, 30)), ("6.0", None, f)]
+    assert not d["notas_soltas"] and not c.validar(d)
+
+
+def test_dados_publicados_sem_ncm_grudado_nem_cest_duplicado():
+    import csv
+    import json
+    import re
+    pasta = Path(__file__).resolve().parent.parent / "dados" / "conv142"
+    assert json.loads((pasta / "metadados.json").read_text(encoding="utf-8"))["avisos_validacao"] == []
+    for nome in ("itens_historico.csv", "escala_nao_relevante_anexo_xxvii.csv"):
+        with (pasta / nome).open(encoding="utf-8", newline="") as f:
+            ruins = [n for r in csv.DictReader(f) for n in r["ncm_sh"].split() if len(re.sub(r"\D", "", n)) > 8]
+        assert ruins == [], nome

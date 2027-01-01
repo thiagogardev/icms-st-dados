@@ -1,14 +1,14 @@
 subgrupo,item,cest,ncm_sh,descricao
-,3.0,03.003.00,2201.10.002201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável"
-,5.0,03.005.00,2201.10.002201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável"
+,3.0,03.003.00,2201.10.00 2201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável"
+,5.0,03.005.00,2201.10.00 2201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável"
 ,6.0,03.006.00,2201,"Outras águas minerais, gasosa ou não, ou potável, naturais; exceto as classificadas no CEST 03.003.00, 03.003.01, 03.005.00, 03.005.01 a 03.005.05, 03.024.00 e 03.025.00"
 ,7.0,03.007.00,2202.10.00,"Água aromatizada artificialmente, exceto os refrescos e refrigerantes"
 ,8.0,03.008.00,2202.99.00,"Outras águas minerais, gasosa ou não, ou potável, naturais, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes"
 ,9.0,03.010.00,2202,Refrigerante em garrafa com capacidade igual ou superior a 600ml
-,10.0,03.010.00,2202.10.002202.99.00,Refrigerante em vidro descartável
+,10.0,03.010.00,2202.10.00 2202.99.00,Refrigerante em vidro descartável
 ,11.0,03.011.00,2202.10.00 2202.99.00,"Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02 e 03.011.01"
-,12.0,03.013.00,2106.902202.99.00,Bebidas energéticas em lata
-,16.0,03.015.00,2106.902202.99.00,Bebidas hidroeletrolíticas
+,12.0,03.013.00,2106.90 2202.99.00,Bebidas energéticas em lata
+,16.0,03.015.00,2106.90 2202.99.00,Bebidas hidroeletrolíticas
 ,18,03.022.00,2202.91.00,Cerveja sem álcool em garrafa de vidro retornável
 ,19,17.110.00,2202.10.00,Refrescos e outras bebidas prontas para beber à base de chá e mate
 ,20,17.111.00,2202.10.00,"Refrescos e outras bebidas não alcoólicas, exceto os refrigerantes e as demais bebidas nos CEST 03.007.00 e 17.110.00"
@@ -18,14 +18,14 @@ subgrupo,item,cest,ncm_sh,descricao
 ,25,17.115.00,2202.99.00,"Bebidas alimentares prontas à base de soja, leite ou cacau, inclusive os produtos denominados bebidas lácteas"
 ,26,03.024.00,2201.10.00,Água mineral em embalagens retornáveis com capacidade igual ou superior a 10 (dez) e inferior a 20 (vinte) litros
 ,27,03.025.00,2201.10.00,Água mineral em embalagens retornáveis com capacidade igual ou superior a 20 (vinte) litros
-,28,03.003.01,2201.10.002201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável"
-,29,03.005.01,2201.10.002201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável"
-,30,03.005.02,2201.10.002201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável"
-,31,03.005.03,2201.10.002201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável"
-,32,03.005.04,2201.10.002201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis"
-,33,03.005.05,2201.10.002201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis"
-,34,03.010.01,2202.10.002202.99.00,Refrigerante em embalagem pet
-,35,03.010.02,2202.10.002202.99.00,Refrigerante em lata
+,28,03.003.01,2201.10.00 2201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável"
+,29,03.005.01,2201.10.00 2201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável"
+,30,03.005.02,2201.10.00 2201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável"
+,31,03.005.03,2201.10.00 2201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável"
+,32,03.005.04,2201.10.00 2201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis"
+,33,03.005.05,2201.10.00 2201.90.00,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis"
+,34,03.010.01,2202.10.00 2202.99.00,Refrigerante em embalagem pet
+,35,03.010.02,2202.10.00 2202.99.00,Refrigerante em lata
 ,37,03.013.01,2106.90 2202.99.00,Bebidas energéticas em embalagem PET
 ,38,03.013.02,2106.90 2202.99.00,Bebidas energéticas em vidro
 ,39,03.022.01,2202.91.00,Cerveja sem álcool em garrafa de vidro descartável
@@ -122,7 +122,7 @@ CHOCOLATES CONSTANTES DO ANEXO XVII,2.2,17.002.02,1806.31.20,"Outras preparaçõ
 CHOCOLATES CONSTANTES DO ANEXO XVII,2.3,17.002.03,1806.31.20,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg"
 CHOCOLATES CONSTANTES DO ANEXO XVII,3,17.003.00,1806.32.10,"Chocolates, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg"
 CHOCOLATES CONSTANTES DO ANEXO XVII,3.1,17.003.01,1806.32.20,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg"
-CHOCOLATES CONSTANTES DO ANEXO XVII,3.1,17.003.01,1806.32.101806.32.20,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg"
+CHOCOLATES CONSTANTES DO ANEXO XVII,3.1,17.003.01,1806.32.10 1806.32.20,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg"
 CHOCOLATES CONSTANTES DO ANEXO XVII,4,17.004.00,1806.90.00,"Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02, 17.007.00 e 17.109.00"
 CHOCOLATES CONSTANTES DO ANEXO XVII,4.1,17.004.01,1806.90.00,"Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02 e 17.007.00"
 CHOCOLATES CONSTANTES DO ANEXO XVII,5,17.005.00,1704.90.10,Ovos de páscoa de chocolate branco

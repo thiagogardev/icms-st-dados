@@ -1,6 +1,6 @@
 {
   "fonte": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2018/CV142_18",
-  "obtido_em": "2027-01-01T06:15:03+00:00",
+  "obtido_em": "2027-01-01T12:15:23+00:00",
   "sha256_pagina": "2a32e4d2fc46a50d7d07ee777ce8eb5576dac7f297e54ab1b66f2a97edf9a2d1",
   "data_referencia_situacao": "2027-01-01",
   "atos_nao_consolidados": [
@@ -12,21 +12,16 @@
   ],
   "redacoes": 1238,
   "por_situacao": {
-    "vigente": 1040,
-    "anterior": 157,
+    "vigente": 1028,
+    "anterior": 169,
     "revogada": 12,
     "sem_efeitos": 29
   },
-  "cests_vigentes": 1036,
+  "cests_vigentes": 1028,
   "segmentos": 25,
   "itens_anexo_xxvii": 222,
   "notas_nao_associadas": 0,
   "linhas_repetidas_na_pagina": 0,
   "divergencias_da_fonte": 6,
-  "avisos_validacao": [
-    "CEST 13.001.00 com 2 redações vigentes ao mesmo tempo (Anexo XIV, itens 1.0, 1.0)",
-    "CEST 13.002.00 com 2 redações vigentes ao mesmo tempo (Anexo XIV, itens 2.0, 2.0)",
-    "CEST 13.003.00 com 2 redações vigentes ao mesmo tempo (Anexo XIV, itens 3.0, 3.0)",
-    "CEST 13.004.00 com 2 redações vigentes ao mesmo tempo (Anexo XIV, itens 4.0, 4.0)"
-  ]
+  "avisos_validacao": []
 }
