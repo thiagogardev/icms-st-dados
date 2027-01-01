@@ -185,39 +185,36 @@ SP,RS,Prot. ICMS 92/09,CEST 10.076.00,8302.10.00,83021000,"Dobradiças de metais
 SP,RS,Prot. ICMS 92/09,CEST 10.077.00,8307,8307,"Tubos flexíveis de metais comuns, mesmo com acessórios, para uso na construção",,10.077.00,2026-08-01,,
 SP,RS,Prot. ICMS 92/09,CEST 10.078.00,8311,8311,"Fios, varetas, tubos, chapas, eletrodos e artefatos semelhantes, de metais comuns ou de carbonetos metálicos, revestidos exterior ou interiormente de decapantes ou de fundentes, para soldagem (soldadura) ou depósito de metal ou de carbonetos metálicos fios e varetas de pós de metais comuns aglomerados, para metalização por projeção",,10.078.00,2026-08-01,,
 SP,RS,Prot. ICMS 92/09,CEST 10.079.00,8481,8481,"Torneiras, válvulas (incluídas as redutoras de pressão e as termostáticas) e dispositivos semelhantes, para canalizações, caldeiras, reservatórios, cubas e outros recipientes",,10.079.00,2026-08-01,,
+SP,RJ,Prot. ICMS 68/07,CEST 13.001.00,3003 3004,3003;3004,"Medicamentos de referência, exceto para uso veterinário",,13.001.00,,,industrial_ou_importador
 SP,RJ,Prot. ICMS 68/07,CEST 13.001.00,3003 3004,3003;3004,"Medicamentos de referência - positiva, exceto para uso veterinário",,13.001.00,,,industrial_ou_importador
 SP,RJ,Prot. ICMS 68/07,CEST 13.001.01,3003 3004,3003;3004,"Medicamentos de referência - negativa, exceto para uso veterinário",,13.001.01,,,industrial_ou_importador
 SP,RJ,Prot. ICMS 68/07,CEST 13.001.02,3003 3004,3003;3004,"Medicamentos de referência - neutra, exceto para uso veterinário",,13.001.02,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.002.00,3003 3004,3003;3004,"Medicamentos genérico, exceto para uso veterinário",,13.002.00,,,industrial_ou_importador
 SP,RJ,Prot. ICMS 68/07,CEST 13.002.00,3003 3004,3003;3004,"Medicamentos genérico - positiva, exceto para uso veterinário",,13.002.00,,,industrial_ou_importador
 SP,RJ,Prot. ICMS 68/07,CEST 13.002.01,3003 3004,3003;3004,"Medicamentos genérico - negativa, exceto para uso veterinário",,13.002.01,,,industrial_ou_importador
 SP,RJ,Prot. ICMS 68/07,CEST 13.002.02,3003 3004,3003;3004,"Medicamentos genérico - neutra, exceto para uso veterinário",,13.002.02,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.003.00,3003 3004,3003;3004,"Medicamentos similar, exceto para uso veterinário",,13.003.00,,,industrial_ou_importador
 SP,RJ,Prot. ICMS 68/07,CEST 13.003.00,3003 3004,3003;3004,"Medicamentos similar - positiva, exceto para uso veterinário",,13.003.00,,,industrial_ou_importador
 SP,RJ,Prot. ICMS 68/07,CEST 13.003.01,3003 3004,3003;3004,"Medicamentos similar - negativa, exceto para uso veterinário",,13.003.01,,,industrial_ou_importador
 SP,RJ,Prot. ICMS 68/07,CEST 13.003.02,3003 3004,3003;3004,"Medicamentos similar - neutra, exceto para uso veterinário",,13.003.02,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.004.00,3003 3004,3003;3004,"Outros tipos de medicamentos, exceto para uso veterinário",,13.004.00,,,industrial_ou_importador
 SP,RJ,Prot. ICMS 68/07,CEST 13.004.00,3003 3004,3003;3004,"Outros tipos de medicamentos - positiva, exceto para uso veterinário",,13.004.00,,,industrial_ou_importador
 SP,RJ,Prot. ICMS 68/07,CEST 13.004.01,3003 3004,3003;3004,"Outros tipos de medicamentos - negativa, exceto para uso veterinário",,13.004.01,,,industrial_ou_importador
 SP,RJ,Prot. ICMS 68/07,CEST 13.004.02,3003 3004,3003;3004,"Outros tipos de medicamentos - neutra, exceto para uso veterinário",,13.004.02,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.005.00,3006.60.00,30066000,"Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - positiva.",,13.005.00,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.005.01,3006.60.00,30066000,"Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - negativa.",,13.005.01,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.005.02,3006.60.00,30066000,"Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – positiva.",,13.005.02,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.005.03,3006.60.00,30066000,"Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – negativa.",,13.005.03,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.005.04,3006.60.00,30066000,"Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – positiva.",,13.005.04,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.005.05,3006.60.00,30066000,"Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – negativa.",,13.005.05,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.006.00,2936,2936,"Provitaminas e vitaminas, naturais ou reproduzidas por síntese (incluídos os concentrados naturais), bem como os seus derivados utilizados principalmente como vitaminas, misturados ou não entre si, mesmo em quaisquer soluções - neutra",,13.006.00,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.007.00,3006.30,300630,Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - positiva,,13.007.00,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.007.01,3006.30,300630,Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - negativa,,13.007.01,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.008.00,3002,3002,"Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário - positiva",,13.008.00,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.008.01,3002,3002,"Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário - negativa",,13.008.01,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.009.00,3002,3002,"Vacinas e produtos semelhantes, exceto para uso veterinário - positiva;",,13.009.00,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.009.01,3002,3002,"Vacinas e produtos semelhantes, exceto para uso veterinário - negativa;",,13.009.01,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.010.00,3005.10.10,30051010,"Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Positiva",,13.010.00,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.010.01,3005.10.10,30051010,"Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Negativa",,13.010.01,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.011.00,3005,3005,"Algodão, atadura, esparadrapo, gazes, pensos, sinapismos, e outros, acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, não impregnados ou recobertos de substâncias farmacêuticas - Lista Neutra",,13.011.00,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.012.00,4015.12.00 4015.19.00,40151200;40151900,Luvas cirúrgicas e luvas de procedimento - neutra,,13.012.00,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.013.00,4014.10.00,40141000,Preservativo – neutra,,13.013.00,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.014.00,9018.31,901831,"Seringas, mesmo com agulhas - neutra",,13.014.00,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.015.00,9018.32.1,9018321,Agulhas para seringas - neutra,,13.015.00,,,industrial_ou_importador
-SP,RJ,Prot. ICMS 68/07,CEST 13.016.00,3926.90.90 9018.90.99,39269090;90189099,Contraceptivos (dispositivos intrauterinos - DIU) - neutra,,13.016.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.005.00,3006.60.00,30066000,"Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas",,13.005.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.005.02,3006.60.00,30066000,"Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas",,13.005.02,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.005.04,3006.60.00,30066000,"Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas",,13.005.04,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.006.00,2936,2936,"Provitaminas e vitaminas, naturais ou reproduzidas por síntese (incluídos os concentrados naturais), bem como os seus derivados utilizados principalmente como vitaminas, misturados ou não entre si, mesmo em quaisquer soluções",,13.006.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.007.00,3006.30,300630,Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente,,13.007.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.008.00,3002,3002,"Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário",,13.008.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.009.00,3002,3002,"Vacinas e produtos semelhantes, exceto para uso veterinário",,13.009.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.010.00,3005.10.10,30051010,"Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas",,13.010.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.011.00,3005,3005,"Algodão, atadura, esparadrapo, gazes, pensos, sinapismos, e outros, acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, não impregnados ou recobertos de substâncias farmacêuticas",,13.011.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.012.00,4015.12.00 4015.19.00,40151200;40151900,Luvas cirúrgicas e luvas de procedimento,,13.012.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.013.00,4014.10.00,40141000,Preservativo,,13.013.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.014.00,9018.31,901831,"Seringas, mesmo com agulhas",,13.014.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.015.00,9018.32.1,9018321,Agulhas para seringas,,13.015.00,,,industrial_ou_importador
+SP,RJ,Prot. ICMS 68/07,CEST 13.016.00,3926.90.90 9018.90.99,39269090;90189099,Contraceptivos (dispositivos intrauterinos - DIU),,13.016.00,,,industrial_ou_importador
 SP,AL,Prot. ICMS 15/07,CEST 21.001.00,7321.11.00 7321.81.00 7321.90.00,73211100;73218100;73219000,Fogões de cozinha de uso doméstico e suas partes,,21.001.00,2026-10-01,,qualquer
 SP,MS,Prot. ICMS 15/07,CEST 21.001.00,7321.11.00 7321.81.00 7321.90.00,73211100;73218100;73219000,Fogões de cozinha de uso doméstico e suas partes,,21.001.00,2026-10-01,,qualquer
 SP,AL,Prot. ICMS 15/07,CEST 21.002.00,8418.10.00,84181000,"Combinações de refrigeradores e congeladores (“freezers”), munidos de portas exteriores separadas",,21.002.00,2026-10-01,,qualquer
@@ -324,8 +321,6 @@ SP,AL,Prot. ICMS 15/07,CEST 21.050.00,8516.79,851679,Outros aparelhos eletrotér
 SP,MS,Prot. ICMS 15/07,CEST 21.050.00,8516.79,851679,Outros aparelhos eletrotérmicos de uso doméstico,,21.050.00,2026-10-01,,qualquer
 SP,AL,Prot. ICMS 15/07,CEST 21.051.00,8516.90.00,85169000,"Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos CEST 21.043.00, 21.044.00, 21.045.00, 21.046.00, 21.047.00, 21.048.00, 21.049.00 e 21.050.00",,21.051.00,2026-10-01,,qualquer
 SP,MS,Prot. ICMS 15/07,CEST 21.051.00,8516.90.00,85169000,"Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos CEST 21.043.00, 21.044.00, 21.045.00, 21.046.00, 21.047.00, 21.048.00, 21.049.00 e 21.050.00",,21.051.00,2026-10-01,,qualquer
-SP,AL,Prot. ICMS 15/07,CEST 21.051.01,8516.90.00,85169000,"Partes dos fogões de cozinha da posição 85.16, descritos nos CEST 21.046.01 e 21.047.01",,21.051.01,2026-10-01,,qualquer
-SP,MS,Prot. ICMS 15/07,CEST 21.051.01,8516.90.00,85169000,"Partes dos fogões de cozinha da posição 85.16, descritos nos CEST 21.046.01 e 21.047.01",,21.051.01,2026-10-01,,qualquer
 SP,AL,Prot. ICMS 15/07,CEST 21.052.00,8517.11.00,85171100,Aparelhos telefônicos por fio com unidade auscultador - microfone sem fio,,21.052.00,2026-10-01,,qualquer
 SP,MS,Prot. ICMS 15/07,CEST 21.052.00,8517.11.00,85171100,Aparelhos telefônicos por fio com unidade auscultador - microfone sem fio,,21.052.00,2026-10-01,,qualquer
 SP,AL,Prot. ICMS 15/07,CEST 21.053.00,8517.13.00 8517.14.3,85171300;8517143,"Telefones inteligentes (“smartphones”) e para redes celulares, excetos por satélite, os de uso automotivo e os classificados nos CEST 21.053.01",,21.053.00,2026-10-01,,qualquer
@@ -1926,7 +1921,7 @@ SP,BA,Prot. ICMS 106/09,,3307.41.00 3307.49.00 3307.90.00 3808.94.19,33074100;33
 SP,BA,Prot. ICMS 106/09,,3401.19.00,34011900,"sabões em barras, pedaços ou figuras moldados",,,,,qualquer
 SP,BA,Prot. ICMS 106/09,,3401.20.90 3402.20.00,34012090;34022000,"sabões ou detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes",,11.002.00;11.003.00;11.007.00,,,qualquer
 SP,BA,Prot. ICMS 106/09,,3402.20.00,34022000,detergentes líquidos,,11.007.00,,,qualquer
-SP,BA,Prot. ICMS 106/09,,3402,3402,"outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto as da posição 34.01. da classificação NCM.",,11.001.00;11.004.00;11.005.00;11.006.00;11.007.00,,,qualquer
+SP,BA,Prot. ICMS 106/09,,3402,3402,"outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto as da posição 34.01. da classificação NCM.",,11.004.00;11.005.00;11.006.00;11.007.00,,,qualquer
 SP,BA,Prot. ICMS 106/09,,3405.10.00,34051000,"Pomadas, cremes e preparações semelhantes, para calçados ou para couros.",,,,,qualquer
 SP,BA,Prot. ICMS 106/09,,3405.40.00,34054000,"Pastas, pós, saponéceos e outras preparações para arear",,,,,qualquer
 SP,BA,Prot. ICMS 106/09,,3505.10.00 3506.91.20 3905.12.00,35051000;35069120;39051200,Facilitadores e goma para passar roupa,,,,,qualquer
@@ -2470,5 +2465,5 @@ SP,AL,Prot. ICMS 14/16,99.0,1701.1 1701.99.00,17011;17019900,"Açúcar refinado,
 SP,AL,Prot. ICMS 14/16,101.0,1701.1 1701.99.00,17011;17019900,"Açúcar cristal, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g",,17.099.00;17.099.01;17.099.02;17.101.00;17.101.01;17.101.02;17.103.00;17.103.01;17.103.02,,,qualquer
 SP,AL,Prot. ICMS 14/16,103.0,1701.1 1701.99.00,17011;17019900,"Outros tipos de açúcar, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g",,17.099.00;17.099.01;17.099.02;17.101.00;17.101.01;17.101.02;17.103.00;17.103.01;17.103.02,,,qualquer
 SP,AL,Prot. ICMS 14/16,106.0,2008.19.00,20081900,Milho para pipoca (micro-ondas),,17.033.00;17.033.01;17.095.00;17.095.01;17.106.00,,,qualquer
-SP,AL,Prot. ICMS 14/16,107.0,2101.1,21011,"Extratos, essências e concentrados de café e preparações à base destes extratos, essências ou concentrados ou à base de café, em embalagens de conteúdo inferior ou igual a 500 g",,17.107.00;17.107.01;17.109.00,,,qualquer
+SP,AL,Prot. ICMS 14/16,107.0,2101.1,21011,"Extratos, essências e concentrados de café e preparações à base destes extratos, essências ou concentrados ou à base de café, em embalagens de conteúdo inferior ou igual a 500 g",,17.107.00;17.107.01,,,qualquer
 SP,AL,Prot. ICMS 14/16,108.0,2101.20,210120,"Extratos, essências e concentrados de chá ou de mate e preparações à base destes extratos, essências ou concentrados ou à base de chá ou de mate, em embalagens de conteúdo inferior ou igual a 500 g, exceto as bebidas prontas à base de mate ou chá",,17.108.00;17.108.01;17.113.00,,,qualquer

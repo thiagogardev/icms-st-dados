@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-30T06:18:01+00:00",
+  "gerado_em": "2027-01-01T06:18:23+00:00",
   "resultado": "ok",
   "onde": "servidor no Brasil (cron diário)",
   "conv142": {
@@ -7,10 +7,7 @@
       {
         "ato": "Conv. ICMS 166/26",
         "alvo": "Conv. ICMS 142/18 Anexo XIV",
-        "operacao": "nova_redacao_anexo",
-        "efeitos_desde": "2027-01-01",
-        "itens_novos": 18,
-        "situacao": "aplicado"
+        "situacao": "ja_consolidado"
       }
     ]
   },
@@ -42,7 +39,7 @@
         "alvo": "Prot. ICMS 15/07",
         "operacao": "excluir_cests",
         "efeitos_desde": "2027-01-01",
-        "situacao": "aguardando_efeito"
+        "situacao": "aplicado"
       },
       {
         "ato": "Prot. ICMS 156/26",

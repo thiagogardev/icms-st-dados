@@ -637,8 +637,8 @@
       "sha256": "b1005d55107b21cea3245ea99fa556f711367572b5f44958fde9203ce4e9fbff"
     }
   ],
-  "obtido_em": "2026-12-30T06:17:56+00:00",
-  "data_referencia": "2026-12-30",
+  "obtido_em": "2027-01-01T06:18:18+00:00",
+  "data_referencia": "2027-01-01",
   "escopo": "todos os protocolos ICMS de ST vigentes no Confaz (catálogo) mais os revogados já lidos; matriz SP -> destino e matriz origem -> destino de todos os signatários",
   "atos_nao_consolidados": [
     {
@@ -667,7 +667,7 @@
       "alvo": "Prot. ICMS 15/07",
       "operacao": "excluir_cests",
       "efeitos_desde": "2027-01-01",
-      "situacao": "aguardando_efeito"
+      "situacao": "aplicado"
     },
     {
       "ato": "Prot. ICMS 156/26",
@@ -681,8 +681,8 @@
     "protocolos": 127,
     "redacoes": 9221,
     "itens_vigentes": 2664,
-    "linhas_matriz": 2473,
-    "linhas_matriz_origem_destino": 96454,
+    "linhas_matriz": 2468,
+    "linhas_matriz_origem_destino": 96442,
     "divergencias_da_fonte": 43,
     "notas_nao_associadas": 30
   }
